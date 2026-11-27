@@ -1,0 +1,34 @@
+---
+title: M-Audio Code pour Reason Studio
+description: Documentation des mappings .remotemap et du script Code25.lua pour les instruments et effets du rack Reason.
+template: splash
+hero:
+  tagline: Guide de référence des contrôles matériels du M-Audio Code associés aux Rack Extensions de Reason Studio.
+  actions:
+    - text: Guide d'installation
+      link: /guides/installation/
+      icon: right-arrow
+    - text: Voir les extensions
+      link: /extensions/
+      icon: seti:crystal
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Ce que couvre ce projet
+
+<CardGrid>
+  <Card title="Contrôles continus" icon="setting">
+    Affectation détaillée des **20 faders**, **16 encodeurs**, du **pavé XY** et des molettes **Pitch / Mod** pour chaque appareil du rack.
+  </Card>
+  <Card title="Boutons 1–16 & Retour LED" icon="approve-check">
+    Gestion bidirectionnelle des états LED via `Code25.lua` et accès rapide au transport (Rewind / Forward sur les boutons 4 et 5).
+  </Card>
+  <Card title="Modes & Pages (Boutons 17–20)" icon="list-format">
+    Bascules de modes (`SYNTH`, `FX`, `COMBI`, `PERFORMANCE`) ou changement de pages selon l'extension active.
+  </Card>
+  <Card title="Recherche instantanée" icon="magnifier">
+    Tapez le nom d'une extension ou d'un paramètre Reason dans la barre de recherche pour trouver immédiatement le contrôle physique associé.
+  </Card>
+</CardGrid>

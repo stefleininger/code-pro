@@ -1,0 +1,36 @@
+/* Couleurs adaptées aux thèmes clair et sombre de Starlight */
+.ctrl-fader {
+  color: #0055CC;
+  font-weight: 600;
+}
+
+.ctrl-knob {
+  color: #C84B00;
+  font-weight: 600;
+}
+
+.ctrl-button {
+  color: #007A4D;
+  font-weight: 600;
+}
+
+.ctrl-xy {
+  color: #9B51E0;
+  font-weight: 600;
+}
+
+:root[data-theme='dark'] .ctrl-fader {
+  color: #4DA3FF;
+}
+
+:root[data-theme='dark'] .ctrl-knob {
+  color: #FF9A3C;
+}
+
+:root[data-theme='dark'] .ctrl-button {
+  color: #2EE59D;
+}
+
+:root[data-theme='dark'] .ctrl-xy {
+  color: #c084fc;
+}

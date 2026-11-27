@@ -1,0 +1,117 @@
+---
+title: Europa
+description: Mapping complet des contrôles M-Audio Code 25 pour le synthétiseur Europa dans Reason Studio.
+sidebar:
+  badge:
+    text: Synthétiseur
+    variant: note
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import europaImg from '../../../assets/extensions/europa.webp';
+
+- **Scope Reason :** `Propellerhead Software` / `se.propellerheads.Europa`
+- **Type :** Synthétiseur spectral (3 moteurs d'oscillateurs, filtre, enveloppe d'amplitude, effets)
+- **Contrôles actifs mappés :** 20 <span class="ctrl-fader">Faders</span>, 16 <span class="ctrl-knob">Knobs</span> (encodeurs), 16 <span class="ctrl-button">Buttons</span>, <span class="ctrl-xy">Pad X / Pad Y</span>, navigation patch (`Back` / `Forward`) et molettes
+
+<img
+  src={europaImg.src}
+  alt="Interface du synthétiseur Europa dans Reason Studio montrant les moteurs, filtres, enveloppes et effets"
+/>
+
+:::tip[Retour d'état LED (`Code25.lua`)]
+Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 16</span> disposent d'un retour d'état lumineux géré par `Code25.lua` selon l'état des paramètres dans Reason (moteurs, routages filtre, unisson, harmoniques et effets).
+:::
+
+## Correspondance des contrôles actifs
+
+<Tabs>
+  <TabItem label="Faders (1–20)">
+    | Contrôle Code 25 | Paramètre Europa | Groupe / Usage |
+    | :--- | :--- | :--- |
+    | <span class="ctrl-fader">Fader 1</span> | `Osc1 Level` | Oscillateur 1 — Niveau |
+    | <span class="ctrl-fader">Fader 2</span> | `Osc1 Shape` | Oscillateur 1 — Forme d'onde |
+    | <span class="ctrl-fader">Fader 3</span> | `Osc1 Oct` | Oscillateur 1 — Octave |
+    | <span class="ctrl-fader">Fader 4</span> | `Osc1 Detune` | Oscillateur 1 — Désaccordage |
+    | <span class="ctrl-fader">Fader 5</span> | `Osc1 Harm Amt` | Oscillateur 1 — Quantité harmonique |
+    | <span class="ctrl-fader">Fader 6</span> | `Osc2 Level` | Oscillateur 2 — Niveau |
+    | <span class="ctrl-fader">Fader 7</span> | `Osc2 Shape` | Oscillateur 2 — Forme d'onde |
+    | <span class="ctrl-fader">Fader 8</span> | `Osc2 Oct` | Oscillateur 2 — Octave |
+    | <span class="ctrl-fader">Fader 9</span> | `Osc2 Detune` | Oscillateur 2 — Désaccordage |
+    | <span class="ctrl-fader">Fader 10</span> | `Osc2 Harm Amt` | Oscillateur 2 — Quantité harmonique |
+    | <span class="ctrl-fader">Fader 11</span> | `Master Volume` | Général — Volume principal |
+    | <span class="ctrl-fader">Fader 12</span> | `Reverb Amount` | Effets — Dosage réverbération |
+    | <span class="ctrl-fader">Fader 13</span> | `Mod Effect Amount` | Effets — Dosage effet de modulation |
+    | <span class="ctrl-fader">Fader 14</span> | `Dist Amount` | Effets — Dosage distorsion |
+    | <span class="ctrl-fader">Fader 15</span> | `EQ Gain` | Égalisation — Gain |
+    | <span class="ctrl-fader">Fader 16</span> | `Delay Amount` | Effets — Dosage délai |
+    | <span class="ctrl-fader">Fader 17</span> | `Amp Attack` | Enveloppe d'amplitude — Attaque |
+    | <span class="ctrl-fader">Fader 18</span> | `Amp Decay` | Enveloppe d'amplitude — Décroissance |
+    | <span class="ctrl-fader">Fader 19</span> | `Amp Sustain` | Enveloppe d'amplitude — Maintien |
+    | <span class="ctrl-fader">Fader 20</span> | `Amp Release` | Enveloppe d'amplitude — Relâchement |
+  </TabItem>
+
+  <TabItem label="Buttons (1–16)">
+    | Bouton Code 25 | Paramètre Europa | Fonction |
+    | :--- | :--- | :--- |
+    | <span class="ctrl-button">Button 1</span> | `Osc1 On` | Activer / couper Oscillateur 1 |
+    | <span class="ctrl-button">Button 2</span> | `Osc1 Filter On` | Filtre Oscillateur 1 |
+    | <span class="ctrl-button">Button 3</span> | `Osc1 Harm On` | Harmoniques Oscillateur 1 |
+    | <span class="ctrl-button">Button 4</span> | `Osc1 Unison On` | Unisson Oscillateur 1 |
+    | <span class="ctrl-button">Button 5</span> | `Osc1 To Filter` | Routage filtre Oscillateur 1 |
+    | <span class="ctrl-button">Button 6</span> | `Osc2 On` | Activer / couper Oscillateur 2 |
+    | <span class="ctrl-button">Button 7</span> | `Osc2 Filter On` | Filtre Oscillateur 2 |
+    | <span class="ctrl-button">Button 8</span> | `Osc2 Harm On` | Harmoniques Oscillateur 2 |
+    | <span class="ctrl-button">Button 9</span> | `Osc2 Unison On` | Unisson Oscillateur 2 |
+    | <span class="ctrl-button">Button 10</span> | `Osc2 To Filter` | Routage filtre Oscillateur 2 |
+    | <span class="ctrl-button">Button 11</span> | `Osc3 On` | Activer / couper Oscillateur 3 |
+    | <span class="ctrl-button">Button 12</span> | `Reverb On` | Activer / couper Réverbération |
+    | <span class="ctrl-button">Button 13</span> | `Phaser On` | Activer / couper Phaser |
+    | <span class="ctrl-button">Button 14</span> | `Dist On` | Activer / couper Distorsion |
+    | <span class="ctrl-button">Button 15</span> | `Eq On` | Activer / couper Égalisation |
+    | <span class="ctrl-button">Button 16</span> | `Delay On` | Activer / couper Délai |
+  </TabItem>
+
+  <TabItem label="Knobs / Encodeurs (1–16)">
+    | Contrôle Code 25 | Paramètre Europa | Groupe / Usage |
+    | :--- | :--- | :--- |
+    | <span class="ctrl-knob">Knob 1</span> | `Osc1 Spread` | Oscillateur 1 — Élargissement stéréo |
+    | <span class="ctrl-knob">Knob 2</span> | `Osc1 Blend` | Oscillateur 1 — Mixage / blend |
+    | <span class="ctrl-knob">Knob 3</span> | `Osc1 Filter Freq` | Oscillateur 1 — Fréquence filtre |
+    | <span class="ctrl-knob">Knob 4</span> | `Osc1 Filter Reso` | Oscillateur 1 — Résonance filtre |
+    | <span class="ctrl-knob">Knob 5</span> | `Osc2 Spread` | Oscillateur 2 — Élargissement stéréo |
+    | <span class="ctrl-knob">Knob 6</span> | `Osc2 Blend` | Oscillateur 2 — Mixage / blend |
+    | <span class="ctrl-knob">Knob 7</span> | `Osc2 Filter Freq` | Oscillateur 2 — Fréquence filtre |
+    | <span class="ctrl-knob">Knob 8</span> | `Osc2 Filter Reso` | Oscillateur 2 — Résonance filtre |
+    | <span class="ctrl-knob">Knob 9</span> | `Osc3 Spread` | Oscillateur 3 — Élargissement stéréo |
+    | <span class="ctrl-knob">Knob 10</span> | `Osc3 Blend` | Oscillateur 3 — Mixage / blend |
+    | <span class="ctrl-knob">Knob 11</span> | `Osc3 Filter Freq` | Oscillateur 3 — Fréquence filtre |
+    | <span class="ctrl-knob">Knob 12</span> | `Osc3 Filter Reso` | Oscillateur 3 — Résonance filtre |
+    | <span class="ctrl-knob">Knob 13</span> | `Filter Drive` | Filtre — Saturation / drive |
+    | <span class="ctrl-knob">Knob 14</span> | `Portamento` | Jeu — Glissement / portamento |
+    | <span class="ctrl-knob">Knob 15</span> | `Amp Pan` | Amplitude — Panoramique |
+    | <span class="ctrl-knob">Knob 16</span> | `Amp Gain` | Amplitude — Gain |
+  </TabItem>
+
+  <TabItem label="Pad XY, Navigation & Molettes">
+    | Contrôle Code 25 | Paramètre Europa | Comportement |
+    | :--- | :--- | :--- |
+    | <span class="ctrl-xy">Pad X</span> | `Filter Freq` | Fréquence de coupure du filtre (axe X) |
+    | <span class="ctrl-xy">Pad Y</span> | `Filter Reso` | Résonance du filtre (axe Y) |
+    | **Back Button** | `Select Previous Patch` | Patch précédent |
+    | **Forward Button** | `Select Next Patch` | Patch suivant |
+    | **Pitch Bend** | `Pitch Bend` | Molette Pitch |
+    | **Modulation** | `Mod Wheel` | Molette de modulation |
+  </TabItem>
+</Tabs>
+
+## Paramètres disponibles non actifs
+
+Les paramètres suivants figurent en commentaire (`//Map`) dans ton fichier pour **Europa** :
+
+- **Oscillateur 1 :** `Osc1 Shape Amt`, `Osc1 Mod1 Amt`, `Osc1 Mod2 Amt`, `Osc1 Harm Pos`, `Osc1 Mod1 On`, `Osc1 Mod2 On`, `Osc1 Mod1`, `Osc1 Mod1 Mod`, `Osc1 Mod2 Mod`, `Osc1 Shape Vel`, `Osc1 Filter Mod`, `Osc1 Unison Mode`, `Osc1 Filter`, `Osc1 Wave`, `Osc1 Pan`, `Osc1 Semi`.
+- **Oscillateur 2 :** `Osc2 Shape Amt`, `Osc2 Mod1 Amt`, `Osc2 Mod2 Amt`, `Osc2 Harm Pos`, `Osc2 Mod1 On`, `Osc2 Mod2 On`, `Osc2 Shape Vel`, `Osc2 Filter Mod`, `Osc2 Unison Mode`, `Osc2 Filter`, `Osc2 Wave`, `Osc2 Oct`, `Osc2 Pan`.
+- **Oscillateur 3 :** `Osc3 To Filter`, `Osc3 Filter On`, `Osc3 Unison On`, `Osc3 Harm On`, `Osc3 Shape`, `Osc3 Detune`, `Osc3 Level`, `Osc3 Shape Amt`, `Osc3 Mod1 Amt`, `Osc3 Mod2 Amt`, `Osc3 Harm Pos`, `Osc3 Harm Amt`, `Osc3 Mod1 On`, `Osc3 Mod2 On`, `Osc3 Shape Vel`, `Osc3 Filter Mod`, `Osc3 Unison Mode`, `Osc3 Filter`, `Osc3 Wave`, `Osc3 Oct`, `Osc3 Pan`.
+- **Filtre, enveloppes & jeu :** `Filter Mod`, `Filter Type`, `Filter Kbd`, `Amp Velocity`, `Key Mode`, `Portamento Mode`, `Aftertouch`, `Env 1 Rate`, `Env 2 Rate`, `Env 3 Rate`, `Env 4 Rate`, `LFO 1 Rate`, `OscSel`, `Pan`, `X`, `Y`.
+- **Effets, EQ & compresseur :** `Comp On`, `Comp Ratio`, `Effect On`, `Dist Drive`, `Dist Type`, `Mod Effect Rate`, `Mod Effect Type`, `Delay FB`, `Delay Synced Time`, `Delay Pan`, `Delay PingPong`, `Delay Sync`, `Delay Time`, `Reverb Size`, `Reverb Damp`, `Reverb Decay`, `EQ Freq`, `EQ Q`.
+- **Banques, variations & affichage :** `1 Rec Bank 1` à `8 Rec Bank 1`, `1 Rec Bank 2` à `7 Rec Bank 2`, `1 Bank 3` à `8 Bank 3`, `Parameters=Filters+FX`, `Parameters=Engine1`, `Parameters=Engine2`, `Parameters=Engine3`, `Varation=Osc`, `Varation=Env`, `Varation=Filters`, `Osc=Eng2`, `Osc=Eng3`, `Osc=Eng1`, `Flip=Flipped`, `Flip=Normal`, `Display=DeviceName`, `Display=ParaName`, `Device Name`, `Patch Name`.

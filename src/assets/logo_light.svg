@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 500 560" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g id="Page-1">
+        <path id="Shape" d="M28.226,119.329L221.774,7.566C239.012,-2.389 260.193,-2.52 277.534,7.173L278.226,7.566L471.759,119.329C489.019,129.297 499.743,147.611 500,167.51L500,391.77C500,411.691 489.482,430.139 472.38,440.308L471.759,440.671L278.226,552.434C260.988,562.389 239.807,562.52 222.466,552.827L221.774,552.434L28.226,440.671C10.966,430.703 0.257,412.374 0,392.489L0,168.23C0,148.294 10.504,129.861 27.605,119.692L28.226,119.329L221.774,7.566L28.226,119.329ZM249.996,93.933L88.902,186.969L88.902,373.025L249.996,466.061L249.996,280.004L411.104,186.969L249.996,93.933Z"/>
+    </g>
+</svg>

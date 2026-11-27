@@ -1,0 +1,27 @@
+services:
+  starlight:
+    image: node:22-alpine
+    container_name: code25-starlight
+    working_dir: /app
+    volumes:
+      - /opt/code25-starlight-docs:/app
+      - code25_starlight_node_modules:/app/node_modules
+    ports:
+      - "4321:4321"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=4321
+    command: >
+      sh -c "
+        if [ ! -f /app/package.json ]; then
+          echo 'Dossier vide : initialise Starlight avec la commande npm create astro@latest' &&
+          tail -f /dev/null;
+        else
+          npm install &&
+          npx astro dev --host 0.0.0.0 --port 4321;
+        fi
+      "
+    restart: unless-stopped
+
+volumes:
+  code25_starlight_node_modules:
