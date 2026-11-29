@@ -1,0 +1,124 @@
+---
+title: Redrum Drum Computer
+description: Mapping complet des contrôles M-Audio Code pour Redrum Drum Computer dans Reason Studio.
+sidebar:
+  badge:
+    text: Percussions
+    variant: note
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import redrumImg from '../../../assets/extensions/redrum-drum-computer.webp';
+
+- **Scope Reason :** `Propellerheads` / `Redrum Drum Computer`
+- **Type :** Boîte à rythmes / Séquenceur à motifs 10 canaux (`Drum 1` à `Drum 10`)
+- **Contrôles actifs mappés :** 20 <span class="ctrl-fader">Faders</span>, 16 <span class="ctrl-knob">Knobs</span> (encodeurs), 16 <span class="ctrl-button">Buttons</span>, navigation patch (`Back` / `Forward`) et 10 déclencheurs de lecture (`Redrum 1–10 Hit`)
+
+<img
+  src={redrumImg.src}
+  alt="Interface de Redrum Drum Computer dans Reason Studio avec ses 10 canaux, séquenceur à pas et motifs"
+/>
+
+:::tip[Retour d'état LED & déclencheurs (`Code.lua`)]
+Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 16</span> et les signaux `Redrum 1 Hit` à `Redrum 10 Hit` (`Drum 1–10 is playing`) permettent de synchroniser les retours visuels et d'état avec Reason.
+
+Pad non actif = Blanc\
+Pad activé dans Redrum = Orange
+:::
+
+## Correspondance des contrôles actifs
+
+<Tabs>
+  <TabItem label="Faders (1–20)">
+| Contrôle Code                            | Paramètre Redrum | Groupe / Usage         |
+| :--------------------------------------- | :--------------- | :--------------------- |
+| <span class="ctrl-fader">Fader 1</span>  | `Drum 1 Level`   | Canal 1 — Niveau       |
+| <span class="ctrl-fader">Fader 2</span>  | `Drum 2 Level`   | Canal 2 — Niveau       |
+| <span class="ctrl-fader">Fader 3</span>  | `Drum 3 Level`   | Canal 3 — Niveau       |
+| <span class="ctrl-fader">Fader 4</span>  | `Drum 4 Level`   | Canal 4 — Niveau       |
+| <span class="ctrl-fader">Fader 5</span>  | `Drum 5 Level`   | Canal 5 — Niveau       |
+| <span class="ctrl-fader">Fader 6</span>  | `Drum 6 Level`   | Canal 6 — Niveau       |
+| <span class="ctrl-fader">Fader 7</span>  | `Drum 7 Level`   | Canal 7 — Niveau       |
+| <span class="ctrl-fader">Fader 8</span>  | `Drum 8 Level`   | Canal 8 — Niveau       |
+| <span class="ctrl-fader">Fader 9</span>  | `Drum 9 Level`   | Canal 9 — Niveau       |
+| <span class="ctrl-fader">Fader 10</span> | `Drum 10 Level`  | Canal 10 — Niveau      |
+| <span class="ctrl-fader">Fader 11</span> | `Drum 1 Pan`     | Canal 1 — Panoramique  |
+| <span class="ctrl-fader">Fader 12</span> | `Drum 2 Pan`     | Canal 2 — Panoramique  |
+| <span class="ctrl-fader">Fader 13</span> | `Drum 3 Pan`     | Canal 3 — Panoramique  |
+| <span class="ctrl-fader">Fader 14</span> | `Drum 4 Pan`     | Canal 4 — Panoramique  |
+| <span class="ctrl-fader">Fader 15</span> | `Drum 5 Pan`     | Canal 5 — Panoramique  |
+| <span class="ctrl-fader">Fader 16</span> | `Drum 6 Pan`     | Canal 6 — Panoramique  |
+| <span class="ctrl-fader">Fader 17</span> | `Drum 7 Pan`     | Canal 7 — Panoramique  |
+| <span class="ctrl-fader">Fader 18</span> | `Drum 8 Pan`     | Canal 8 — Panoramique  |
+| <span class="ctrl-fader">Fader 19</span> | `Drum 9 Pan`     | Canal 9 — Panoramique  |
+| <span class="ctrl-fader">Fader 20</span> | `Drum 10 Pan`    | Canal 10 — Panoramique |
+  </TabItem>
+
+  <TabItem label="Knobs / Encodeurs (1–16)">
+| Contrôle Code                          | Paramètre Redrum         | Groupe / Usage                                 |
+| :------------------------------------- | :----------------------- | :--------------------------------------------- |
+| <span class="ctrl-knob">Knob 1</span>  | `Drum 1 Pitch`           | Canal 1 — Pitch                                |
+| <span class="ctrl-knob">Knob 2</span>  | `Drum 2 Pitch`           | Canal 2 — Pitch                                |
+| <span class="ctrl-knob">Knob 3</span>  | `Drum 3 Pitch`           | Canal 3 — Pitch                                |
+| <span class="ctrl-knob">Knob 4</span>  | `Drum 4 Pitch`           | Canal 4 — Pitch                                |
+| <span class="ctrl-knob">Knob 5</span>  | `Drum 5 Pitch`           | Canal 5 — Pitch                                |
+| <span class="ctrl-knob">Knob 6</span>  | `Drum 6 Pitch`           | Canal 6 — Pitch                                |
+| <span class="ctrl-knob">Knob 7</span>  | `Drum 7 Pitch`           | Canal 7 — Pitch                                |
+| <span class="ctrl-knob">Knob 8</span>  | `Drum 8 Pitch`           | Canal 8 — Pitch                                |
+| <span class="ctrl-knob">Knob 9</span>  | `Drum 9 Pitch`           | Canal 9 — Pitch                                |
+| <span class="ctrl-knob">Knob 10</span> | `Drum 10 Pitch`          | Canal 10 — Pitch                               |
+| <span class="ctrl-knob">Knob 11</span> | `Master Level`           | Général — Niveau principal                     |
+| <span class="ctrl-knob">Knob 12</span> | `Pattern Select in Bank` | Séquenceur — Sélection de motif dans la banque |
+| <span class="ctrl-knob">Knob 13</span> | `Drum 1 Length`          | Canal 1 — Longueur                             |
+| <span class="ctrl-knob">Knob 14</span> | `Drum 8 Length`          | Canal 8 — Longueur                             |
+| <span class="ctrl-knob">Knob 15</span> | `Drum 9 Length`          | Canal 9 — Longueur                             |
+| <span class="ctrl-knob">Knob 16</span> | `Drum 10 Length`         | Canal 10 — Longueur                            |
+  </TabItem>
+
+  <TabItem label="Buttons (1–16)">
+| Bouton Code                                | Paramètre Redrum | Fonction                                |
+| :----------------------------------------- | :--------------- | :-------------------------------------- |
+| <span class="ctrl-button">Button 1</span>  | `Drum 1 Mute`    | Couper / activer Canal 1                |
+| <span class="ctrl-button">Button 2</span>  | `Drum 2 Mute`    | Couper / activer Canal 2                |
+| <span class="ctrl-button">Button 3</span>  | `Drum 3 Mute`    | Couper / activer Canal 3                |
+| <span class="ctrl-button">Button 4</span>  | `Drum 4 Mute`    | Couper / activer Canal 4                |
+| <span class="ctrl-button">Button 5</span>  | `Drum 5 Mute`    | Couper / activer Canal 5                |
+| <span class="ctrl-button">Button 6</span>  | `Drum 6 Mute`    | Couper / activer Canal 6                |
+| <span class="ctrl-button">Button 7</span>  | `Drum 7 Mute`    | Couper / activer Canal 7                |
+| <span class="ctrl-button">Button 8</span>  | `Drum 8 Mute`    | Couper / activer Canal 8                |
+| <span class="ctrl-button">Button 9</span>  | `Drum 9 Mute`    | Couper / activer Canal 9                |
+| <span class="ctrl-button">Button 10</span> | `Drum 10 Mute`   | Couper / activer Canal 10               |
+| <span class="ctrl-button">Button 11</span> | `Run`            | Démarrer / arrêter le séquenceur Redrum |
+| <span class="ctrl-button">Button 12</span> | `Pattern 1`      | Sélectionner Motif 1                    |
+| <span class="ctrl-button">Button 13</span> | `Pattern 2`      | Sélectionner Motif 2                    |
+| <span class="ctrl-button">Button 14</span> | `Pattern 3`      | Sélectionner Motif 3                    |
+| <span class="ctrl-button">Button 15</span> | `Pattern 4`      | Sélectionner Motif 4                    |
+| <span class="ctrl-button">Button 16</span> | `Pattern 5`      | Sélectionner Motif 5                    |
+  </TabItem>
+
+  <TabItem label="Navigation & Lecture (Hit)">
+| Contrôle / Événement                            | Paramètre Redrum        | Comportement                     |
+| :---------------------------------------------- | :---------------------- | :------------------------------- |
+| **Back Button**    | `Select Previous Patch` | Patch précédent                  |
+| **Forward Button** | `Select Next Patch`     | Patch suivant                    |
+| `Redrum 1 Hit`                                  | `Drum 1 is playing`     | Lecture / déclenchement Canal 1  |
+| `Redrum 2 Hit`                                  | `Drum 2 is playing`     | Lecture / déclenchement Canal 2  |
+| `Redrum 3 Hit`                                  | `Drum 3 is playing`     | Lecture / déclenchement Canal 3  |
+| `Redrum 4 Hit`                                  | `Drum 4 is playing`     | Lecture / déclenchement Canal 4  |
+| `Redrum 5 Hit`                                  | `Drum 5 is playing`     | Lecture / déclenchement Canal 5  |
+| `Redrum 6 Hit`                                  | `Drum 6 is playing`     | Lecture / déclenchement Canal 6  |
+| `Redrum 7 Hit`                                  | `Drum 7 is playing`     | Lecture / déclenchement Canal 7  |
+| `Redrum 8 Hit`                                  | `Drum 8 is playing`     | Lecture / déclenchement Canal 8  |
+| `Redrum 9 Hit`                                  | `Drum 9 is playing`     | Lecture / déclenchement Canal 9  |
+| `Redrum 10 Hit`                                 | `Drum 10 is playing`    | Lecture / déclenchement Canal 10 |
+  </TabItem>
+</Tabs>
+
+## Paramètres disponibles non actifs
+
+Les paramètres suivants figurent en commentaire (`//Map`) dans ton fichier pour **Redrum Drum Computer** :
+
+* **Canaux & longueurs (`Drum 1` à `Drum 10`) :** `Drum 2–7 Length`, `Drum 1–10 Vel to Level`, `Drum 1–10 Send 1 Amount`, `Drum 1–10 Send 2 Amount`, `Drum 1–10 Decay/Gate Mode`, `Drum 1–10 Solo`, `Drum 1–10 is playing`, `Drum 1–2 & 10 Tone`, `Drum 1–2 & 10 Vel to Tone`, `Channel 1–10 Play`, `Channel 1–10 Sample`, `Channel 8 and 9 Exclusive`.
+* **Échantillon, pitch bend & modulation par canal :** `Drum 3–5 & 8–9 Sample Start`, `Drum 3–5 & 8–9 Vel to Sample Start`, `Drum 6–7 Pitch Bend Rate`, `Drum 6–7 Vel to Pitch Bend`, `Drum 6–7 Pitch Bend Amount`, `Select Drum 1–4 & 9–10`.
+* **Motifs, banques & séquenceur :** `Pattern 6–8`, `Bank A–D`, `Bank Select`, `Selected Pattern`, `Pattern Enable`, `Enable Pattern Section Playback`, `Resolution`, `Flam Amount`, `Shuffle`, `Edit Accent`, `Edit Steps`, `High Quality Interpolation`, `Selected Drum Toggle Step 1–16`, `Selected Drum Step 1–16`, `Selected Drum Step Out 1–16`.
+* **Banques, variations, sections & affichage :** `Drums=1-4` / `5-8` / `9-10`, `Drums=Drum1-7` / `Drum8-10` / `Drum1-8` / `Drum9-10`, `Drum=Drum1-7` / `Drum8-10`, `Channels=Drum 1-8` / `9-10` / `1-7` / `8-10`, `Bank=Chan1-8` / `Chan9-10` / `Bank1` / `Bank2`, `Layers=Mixer` / `Chan`, `Section=Pan` / `Sends` / `EQ` / `Plug-in` / `Auto`, `Variation=Pitch/Play` / `Length/Play` / `Pitch/Pattern` / `Length/Pattern`, `ControlSet=Main` / `Ch1-3` / `Ch4-6` / `Ch7-10` / `Ch1-3 Aux` / `Ch4-6 Aux` / `Ch7-10 Aux` / `Sampling`, `Sliders=Pitch` / `Level`, `Knobs=Length` / `Pitch`, `Rotaries=Pitch` / `Length` / `Pan` / `Send1` / `Tone` / `Vel`, `Buttons=Pattern` / `Param`, `Mixer_vars`, `Send_vars`, `Chan_vars`, `Drum_vars`, `Button_vars`, `Meter 1–8`, `Row 1 Channel 8`, `1–5 & 7–8 Rec Bank 1`, `1–8 Bank 3`, `Keyboard Shortcut Variations=...`, `Flip=Flipped` / `Normal` / `Flip On` / `Flip Off`, `Display=DeviceName` / `ParaName`, `Shift=ShiftDown` / `ShiftUp`, `ShiftState=ShiftON` / `ShiftOFF`, `Active=On` / `Off`, `Blue/Green/White/RedClickState`, `Select Patch Delta`, `Patch Name`, `Device Name`, `Pitch bend`, `Mod Wheel`, `X`, `9_1`, `G0`, `C-1`, `C#-1`, `F#2`, `G#2`, `A#2`, `C#3`, `D#3`, `F#3`, `G#3`, `A#3`, `C#4`, `D#4`.

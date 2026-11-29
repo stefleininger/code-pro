@@ -12,7 +12,7 @@ import kongImg from '../../../assets/extensions/kong-drum-designer.webp';
 
 - **Scope Reason :** `Propellerheads` / `Kong Drum Designer`
 - **Type :** Boîte à rythmes / Synthétiseur de percussions 16 pads (Drum Modules, Bus FX, Master FX)
-- **Contrôles actifs mappés :** 19 <span class="ctrl-fader">Faders</span>, 16 <span class="ctrl-knob">Knobs</span> (encodeurs), 16 <span class="ctrl-button">Buttons</span>, <span class="ctrl-xy">Macro X / Macro Y</span>, navigation patch (`Back` / `Forward`) et molettes
+- **Contrôles actifs mappés :** 19 <span class="ctrl-fader">Faders</span>, 16 <span class="ctrl-knob">Knobs</span> (encodeurs), 16 <span class="ctrl-button">Buttons</span>, <span class="ctrl-xy">Macro X / Macro Y</span>, navigation patch (`Back` / `Forward`), molettes  et 16 déclencheurs de lecture (`Pad 1–16 Hit Indication`)
 
 <img
   src={kongImg.src}
@@ -20,7 +20,10 @@ import kongImg from '../../../assets/extensions/kong-drum-designer.webp';
 />
 
 :::tip[Retour d'état LED (`Code25.lua`)]
-Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 16</span> bénéficient d'un retour d'état lumineux géré par `Code25.lua` reflétant l'état **Mute** de chacun des 16 pads dans Reason.
+Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 16</span> bénéficient d'un retour d'état lumineux reflétant l'état **Mute** de chacun des 16 pads dans Reason et les signaux `Pad 1 Hit Indication` à `Pad 16 Hit Indication` (`Drum 1–16 is playing`) permettent de synchroniser les retours visuels et d'état avec Reason.
+
+Pad non actif = Blanc\
+Pad activé dans Redrum = Orange
 :::
 
 ## Correspondance des contrôles actifs
@@ -51,7 +54,7 @@ Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Butto
   </TabItem>
 
   <TabItem label="Knobs / Encodeurs (1–16)">
-| Contrôle Code                             | Paramètre Kong         | Groupe / Usage                    |
+| Contrôle Code                          | Paramètre Kong         | Groupe / Usage                    |
 | :------------------------------------- | :--------------------- | :-------------------------------- |
 | <span class="ctrl-knob">Knob 1</span>  | `Drum 1 Pitch Offset`  | Pad 1 — Accordage (Pitch Offset)  |
 | <span class="ctrl-knob">Knob 2</span>  | `Drum 2 Pitch Offset`  | Pad 2 — Accordage (Pitch Offset)  |
@@ -72,7 +75,7 @@ Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Butto
   </TabItem>
 
   <TabItem label="Buttons (1–16)">
-| Bouton Code                                   | Paramètre Kong | Fonction                |
+| Bouton Code                                | Paramètre Kong | Fonction                |
 | :----------------------------------------- | :------------- | :---------------------- |
 | <span class="ctrl-button">Button 1</span>  | `Pad 1 Mute`   | Couper / activer Pad 1  |
 | <span class="ctrl-button">Button 2</span>  | `Pad 2 Mute`   | Couper / activer Pad 2  |
@@ -93,14 +96,30 @@ Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Butto
   </TabItem>
 
   <TabItem label="Macro XY, Navigation & Molettes">
-| Contrôle Code                        | Paramètre Kong          | Comportement                  |
-| :----------------------------------- | :---------------------- | :---------------------------- |
-| <span class="ctrl-xy">Macro X</span> | `Bus FX P1`             | Paramètre 1 du Bus FX (axe X) |
-| <span class="ctrl-xy">Macro Y</span> | `Bus FX P2`             | Paramètre 2 du Bus FX (axe Y) |
-| **Back Button**                      | `Select Previous Patch` | Kit / patch précédent         |
-| **Forward Button**                   | `Select Next Patch`     | Kit / patch suivant           |
-| **Pitch Bend**                       | `Pitch Bend`            | Molette Pitch                 |
-| **Modulation**                       | `Mod Wheel`             | Molette de modulation         |
+| Contrôle Code                        | Paramètre Kong          | Comportement                    |
+| :----------------------------------- | :---------------------- | :------------------------------ |
+| <span class="ctrl-xy">Macro X</span> | `Bus FX P1`             | Paramètre 1 du Bus FX (axe X)   |
+| <span class="ctrl-xy">Macro Y</span> | `Bus FX P2`             | Paramètre 2 du Bus FX (axe Y)   |
+| **Back Button**                      | `Select Previous Patch` | Kit / patch précédent           |
+| **Forward Button**                   | `Select Next Patch`     | Kit / patch suivant             |
+| **Pitch Bend**                       | `Pitch Bend`            | Molette Pitch                   |
+| **Modulation**                       | `Mod Wheel`             | Molette de modulation           |
+| **Pad 1 Hit Indication**             | `Pad 1 Hit Indication`  | Lecture / Déclenchement Drum 1  |
+| **Pad 2 Hit Indication**             | `Pad 2  Hit Indication` | Lecture / Déclenchement Drum 2  |
+| **Pad 3 Hit Indication**             | `Pad 3 Hit Indication`  | Lecture / Déclenchement Drum 3  |
+| **Pad 4 Hit Indication**             | `Pad 4 Hit Indication`  | Lecture / Déclenchement Drum 4  |
+| **Pad 5 Hit Indication**             | `Pad 5 Hit Indication`  | Lecture / Déclenchement Drum 5  |
+| **Pad 6 Hit Indication**             | `Pad 6 Hit Indication`  | Lecture / Déclenchement Drum 6  |
+| **Pad 7 Hit Indication**             | `Pad 7 Hit Indication`  | Lecture / Déclenchement Drum 7  |
+| **Pad 8 Hit Indication**             | `Pad 8 Hit Indication`  | Lecture / Déclenchement Drum 8  |
+| **Pad 9 Hit Indication**             | `Pad 9 Hit Indication`  | Lecture / Déclenchement Drum 9  |
+| **Pad 10 Hit Indication**            | `Pad 10 Hit Indication` | Lecture / Déclenchement Drum 10 |
+| **Pad 11 Hit Indication**            | `Pad 11 Hit Indication` | Lecture / Déclenchement Drum 11 |
+| **Pad 12 Hit Indication**            | `Pad 12 Hit Indication` | Lecture / Déclenchement Drum 12 |
+| **Pad 13 Hit Indication**            | `Pad 13 Hit Indication` | Lecture / Déclenchement Drum 13 |
+| **Pad 14 Hit Indication**            | `Pad 14 Hit Indication` | Lecture / Déclenchement Drum 14 |
+| **Pad 15 Hit Indication**            | `Pad 15 Hit Indication` | Lecture / Déclenchement Drum 15 |
+| **Pad 16 Hit Indication**            | `Pad 16 Hit Indication` | Lecture / Déclenchement Drum 16  |
   </TabItem>
 </Tabs>
 

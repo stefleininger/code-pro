@@ -1,0 +1,71 @@
+---
+title: Extensions du Rack
+description: Vue d'ensemble des Rack Extensions et périphériques du rack Reason Studio documentés pour le contrôleur M-Audio Code.
+sidebar:
+  order: 0
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+Cette section regroupe les correspondances de contrôles entre le clavier **M-Audio Code** (`Code.lua` et fichiers `.remotemap`) et les instruments, percussions et effets du rack **Reason Studio 14**.
+
+Sur l'ensemble des fiches, les couleurs reprennent les familles physiques du **Code** : <span class="ctrl-fader">Fader</span>, <span class="ctrl-knob">Knob</span>, <span class="ctrl-button">Button</span> et <span class="ctrl-xy">Pad / Macro XY</span> et le comportement du retour visuel des boutons et des pads.
+
+## Extensions déjà documentées
+
+<CardGrid>
+  <Card title="Europa" icon="seti:audio">
+    Synthétiseur spectral (3 moteurs, filtre, enveloppe d'amplitude, effets).
+    <br />
+    <a href="/code-pro/extensions/europa/">Voir la fiche Europa →</a>
+  </Card>
+  <Card title="Acoustic Guitarist" icon="seti:audio">
+    Guitare acoustique à motifs et réglages de jeu (`Volume`, `Character`, `Style`, `Latch`).
+    <br />
+    <a href="/code-pro/extensions/acoustic-guitarist/">Voir la fiche Acoustic Guitarist →</a>
+  </Card>
+  <Card title="Kong Drum Designer" icon="seti:audio">
+    Boîte à rythmes 16 pads (`Drum Level`, `Pitch Offset`, `Pad Mute`, `Macro XY`).
+    <br />
+    <a href="/code-pro/extensions/kong-drum-designer/">Voir la fiche Kong Drum Designer →</a>
+  </Card>
+  <Card title="Redrum Drum Computer" icon="seti:audio">
+    Séquenceur à motifs 10 canaux (`Drum Level`, `Pan`, `Pitch`, `Mute`, `Run`, `Pattern`).
+    <br />
+    <a href="/code-pro/extensions/redrum/">Voir la fiche Redrum Drum Computer →</a>
+  </Card>
+</CardGrid>
+
+## Prochaines extensions à ajouter
+
+Liste des principaux périphériques natifs et Rack Extensions de **Reason 14** à documenter au fil de la création des fichiers `.remotemap` :
+
+### Synthétiseurs & Instruments
+* **Polytone** — Synthétiseur double couche (Dual-Layer Synthesizer)
+* **Thor** — Synthétiseur polysonic modulaire
+* **Malström** — Synthétiseur graintable
+* **Subtractor** — Synthétiseur analogique soustractif
+* **Monotone** — Synthétiseur de basse
+* **Objekt** — Synthétiseur à modélisation physique
+* **Mimic** — Sampleur créatif
+* **NN-XT** — Sampleur avancé
+* **Dr. Octo Rex** — Lecteur de boucles REX
+* **ID8** — Module d'instruments généralistes
+
+### Effets & Traitement du signal
+* **RV-9 Reverb Station** — Nouvelle station de réverbération de Reason 14 (9 algorithmes dont granulaire, spectral et Echoverb)
+* **RV7000 MkII** — Réverbération numérique et à convolution
+* **Scream 4** — Distorsion et saturation multi-modes
+* **The Echo** — Délai stéréo avec modulation et filtrage
+* **Audiomatic** — Processeur d'effets rétro et lo-fi
+* **Synchronous** — Modulateur d'effets rythmiques
+* **Neptune** — Correcteur de hauteur et synthétiseur vocal
+* **Softube Amp & Bass Amp** — Simulations d'amplis guitare et basse
+* **MClass Suite** — Equalizer, Stereo Imager, Compressor et Maximizer
+
+### Utilitaires & Players MIDI
+* **Combinator** — Rack combiné avec panneau frontal personnalisable (potentiomètres, faders, boutons)
+* **RPG-8** — Arpégiateur monophonique
+* **Matrix** — Séquenceur à motifs CV/Gate
+* **Pulsar** — Double LFO
+* **Scales & Chords** — Générateur d'accords et de gammes
