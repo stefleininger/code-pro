@@ -1,0 +1,113 @@
+---
+title: Polytone
+description: Mapping complet des contrôles M-Audio Code pour le synthétiseur Polytone dans Reason Studio.
+sidebar:
+  badge:
+    text: Synthétiseur
+    variant: note
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import polytoneImg from '../../../assets/extensions/polytone.webp';
+
+- **Scope Reason :** `Propellerhead Software` / `se.propellerheads.Polytone`
+- **Type :** Synthétiseur polyphonique double couche (Couches A et B, filtres, enveloppes d'amplitude, LFO global, Chorus & Reverb)
+- **Contrôles actifs mappés :** 20 <span class="ctrl-fader">Faders</span>, 16 <span class="ctrl-knob">Knobs</span> (encodeurs), 15 <span class="ctrl-button">Buttons</span> (`Button 16` libre), <span class="ctrl-xy">Macro X / Macro Y</span>, navigation patch (`Back` / `Forward`) et molettes
+
+<img
+  src={polytoneImg.src}
+  alt="Interface du synthétiseur Polytone dans Reason Studio avec ses deux couches A et B, oscillateurs, filtres et effets"
+/>
+
+:::tip[Retour d'état LED (`Code.lua`)]
+Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 15</span> bénéficient d'un retour d'état lumineux géré par `Code.lua` selon l'état des sélections, modes et formes d'onde dans Reason.
+:::
+
+## Correspondance des contrôles actifs
+
+<Tabs>
+  <TabItem label="Faders (1–20)">
+| Contrôle Code                            | Paramètre Polytone  | Groupe / Usage                                 |
+| :--------------------------------------- | :------------------ | :--------------------------------------------- |
+| <span class="ctrl-fader">Fader 1</span>  | `Master Volume`     | Général — Volume principal                     |
+| <span class="ctrl-fader">Fader 2</span>  | `Layer Balance`     | Couches A / B — Balance entre couches          |
+| <span class="ctrl-fader">Fader 3</span>  | `Age`               | Général — Paramètre Age                        |
+| <span class="ctrl-fader">Fader 4</span>  | `Global LFO Rate`   | LFO global — Vitesse                           |
+| <span class="ctrl-fader">Fader 5</span>  | `Reverb Decay`      | Réverbération — Déclin                         |
+| <span class="ctrl-fader">Fader 6</span>  | `Amp Gain A`        | Couche A — Gain d'amplitude                    |
+| <span class="ctrl-fader">Fader 7</span>  | `Amp Env Attack A`  | Couche A — Enveloppe d'amplitude : Attaque     |
+| <span class="ctrl-fader">Fader 8</span>  | `Amp Env Decay A`   | Couche A — Enveloppe d'amplitude : Déclin      |
+| <span class="ctrl-fader">Fader 9</span>  | `Amp Env Sustain A` | Couche A — Enveloppe d'amplitude : Maintien    |
+| <span class="ctrl-fader">Fader 10</span> | `Amp Env Release A` | Couche A — Enveloppe d'amplitude : Relâchement |
+| <span class="ctrl-fader">Fader 11</span> | `Amp Gain B`        | Couche B — Gain d'amplitude                    |
+| <span class="ctrl-fader">Fader 12</span> | `Amp Env Attack B`  | Couche B — Enveloppe d'amplitude : Attaque     |
+| <span class="ctrl-fader">Fader 13</span> | `Amp Env Decay B`   | Couche B — Enveloppe d'amplitude : Déclin      |
+| <span class="ctrl-fader">Fader 14</span> | `Amp Env Sustain B` | Couche B — Enveloppe d'amplitude : Maintien    |
+| <span class="ctrl-fader">Fader 15</span> | `Amp Env Release B` | Couche B — Enveloppe d'amplitude : Relâchement |
+| <span class="ctrl-fader">Fader 16</span> | `Noise Level A`     | Couche A — Niveau du bruit                     |
+| <span class="ctrl-fader">Fader 17</span> | `Portamento Time A` | Couche A — Temps de portamento                 |
+| <span class="ctrl-fader">Fader 18</span> | `FM Amt A`          | Couche A — Quantité de modulation FM           |
+| <span class="ctrl-fader">Fader 19</span> | `Portamento Time B` | Couche B — Temps de portamento                 |
+| <span class="ctrl-fader">Fader 20</span> | `FM Amt B`          | Couche B — Quantité de modulation FM           |
+  </TabItem>
+
+  <TabItem label="Knobs / Encodeurs (1–16)">
+| Contrôle Code                          | Paramètre Polytone | Groupe / Usage                            |
+| :------------------------------------- | :----------------- | :---------------------------------------- |
+| <span class="ctrl-knob">Knob 1</span>  | `Global LFO Level` | LFO global — Niveau                       |
+| <span class="ctrl-knob">Knob 2</span>  | `Global LFO Dest`  | LFO global — Destination                  |
+| <span class="ctrl-knob">Knob 3</span>  | `Chorus Amount`    | Chorus — Dosage                           |
+| <span class="ctrl-knob">Knob 4</span>  | `Reverb Amount`    | Réverbération — Dosage                    |
+| <span class="ctrl-knob">Knob 5</span>  | `Filter Type A`    | Couche A — Type de filtre                 |
+| <span class="ctrl-knob">Knob 6</span>  | `Filter Env Amt A` | Couche A — Enveloppe de filtre : Quantité |
+| <span class="ctrl-knob">Knob 7</span>  | `Osc 1 Pitch A`    | Couche A — Oscillateur 1 : Pitch          |
+| <span class="ctrl-knob">Knob 8</span>  | `Osc 2 Pitch A`    | Couche A — Oscillateur 2 : Pitch          |
+| <span class="ctrl-knob">Knob 9</span>  | `Filter Freq B`    | Couche B — Filtre : Fréquence             |
+| <span class="ctrl-knob">Knob 10</span> | `Filter Reso B`    | Couche B — Filtre : Résonance             |
+| <span class="ctrl-knob">Knob 11</span> | `Filter Type B`    | Couche B — Type de filtre                 |
+| <span class="ctrl-knob">Knob 12</span> | `Filter Env Amt B` | Couche B — Enveloppe de filtre : Quantité |
+| <span class="ctrl-knob">Knob 13</span> | `Osc 1 Pitch B`    | Couche B — Oscillateur 1 : Pitch          |
+| <span class="ctrl-knob">Knob 14</span> | `Osc 2 Pitch B`    | Couche B — Oscillateur 2 : Pitch          |
+| <span class="ctrl-knob">Knob 15</span> | `Filter Mod A`     | Couche A — Modulation de filtre           |
+| <span class="ctrl-knob">Knob 16</span> | `Filter Mod B`     | Couche B — Modulation de filtre           |
+  </TabItem>
+
+  <TabItem label="Buttons (1–15)">
+| Bouton Code                                | Paramètre Polytone  | Fonction                                  |
+| :----------------------------------------- | :------------------ | :---------------------------------------- |
+| <span class="ctrl-button">Button 1</span>  | `Layer Select`      | Sélection de couche                       |
+| <span class="ctrl-button">Button 2</span>  | `Key Mode`          | Mode clavier                              |
+| <span class="ctrl-button">Button 3</span>  | `Global LFO Sync`   | Synchronisation du LFO global             |
+| <span class="ctrl-button">Button 4</span>  | `Chorus Type`       | Type de Chorus                            |
+| <span class="ctrl-button">Button 5</span>  | `Reverb Type`       | Type de Réverbération                     |
+| <span class="ctrl-button">Button 6</span>  | `Portamento Mode A` | Couche A — Mode de portamento             |
+| <span class="ctrl-button">Button 7</span>  | `Osc 1 Wave A`      | Couche A — Forme d'onde Oscillateur 1     |
+| <span class="ctrl-button">Button 8</span>  | `Osc 2 Wave A`      | Couche A — Forme d'onde Oscillateur 2     |
+| <span class="ctrl-button">Button 9</span>  | `Osc Sync A`        | Couche A — Synchronisation d'oscillateurs |
+| <span class="ctrl-button">Button 10</span> | `LFO Wave A`        | Couche A — Forme d'onde LFO               |
+| <span class="ctrl-button">Button 11</span> | `Portamento Mode B` | Couche B — Mode de portamento             |
+| <span class="ctrl-button">Button 12</span> | `Osc 1 Wave B`      | Couche B — Forme d'onde Oscillateur 1     |
+| <span class="ctrl-button">Button 13</span> | `Osc 2 Wave B`      | Couche B — Forme d'onde Oscillateur 2     |
+| <span class="ctrl-button">Button 14</span> | `Osc Sync B`        | Couche B — Synchronisation d'oscillateurs |
+| <span class="ctrl-button">Button 15</span> | `LFO Wave B`        | Couche B — Forme d'onde LFO               |
+  </TabItem>
+
+  <TabItem label="Macro XY, Navigation & Molettes">
+| Contrôle Code                        | Paramètre Polytone      | Comportement                                              |
+| :----------------------------------- | :---------------------- | :-------------------------------------------------------- |
+| <span class="ctrl-xy">Macro X</span> | `Filter Freq A`         | Couche A — Fréquence de coupure du filtre (axe X)         |
+| <span class="ctrl-xy">Macro Y</span> | `Filter Reso A`         | Couche A — Résonance du filtre (axe Y)                    |
+| **Back Button**                      | `Select Next Patch`     | Patch suivant *(assigné sur Back dans le remotemap)*      |
+| **Forward Button**                   | `Select Previous Patch` | Patch précédent *(assigné sur Forward dans le remotemap)* |
+| **Pitch Bend**                       | `Pitch Bend`            | Molette Pitch                                             |
+| **Modulation**                       | `Mod Wheel`             | Molette de modulation                                     |
+  </TabItem>
+</Tabs>
+
+## Paramètres disponibles non actifs (`//Map`)
+
+Les paramètres suivants figurent en commentaire (`//Map`) dans ton fichier pour **Polytone** :
+
+- **Oscillateurs & bruit :** `Osc 1 Shape A`, `Osc 2 Shape A`, `Osc Mix A`, `Osc 1 Shape B`, `Osc 2 Shape B`, `Osc Mix B`, `Noise Level B`.
+- **Enveloppes de filtre (Couches A & B) :** `Filter Env Attack A`, `Filter Env Decay A`, `Filter Env Sustain A`, `Filter Env Release A`, `Filter Env Attack B`, `Filter Env Decay B`, `Filter Env Sustain B`, `Filter Env Release B`.
+- **Affichage :** `Device Name`, `Patch Name`.

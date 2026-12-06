@@ -1,0 +1,97 @@
+---
+title: Dr. OctoREX
+description: Mapping complet des contrôles M-Audio Code pour Dr. OctoREX dans Reason Studio.
+sidebar:
+  badge:
+    text: Boucles & Sampleur
+    variant: note
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import drRexImg from '../../../assets/extensions/dr-rex-loop-player.webp';
+
+- **Scope Reason :** `Propellerheads` / `Dr.REX Loop Player`
+- **Type :** Lecteur de boucles REX et synthétiseur soustractif intégré (enveloppes Amp/Filter, LFO, 8 slots de boucles)
+- **Contrôles actifs mappés :** 10 <span class="ctrl-fader">Faders</span>, 8 <span class="ctrl-knob">Knobs</span> (encodeurs), 16 <span class="ctrl-button">Buttons</span>, <span class="ctrl-xy">Macro X / Macro Y</span>, navigation patch (`Back` / `Forward`) et molettes
+
+<img
+  src={drRexImg.src}
+  alt="Interface de Dr. REX Loop Player dans Reason Studio avec ses enveloppes, son filtre, son LFO et ses emplacements de boucles"
+/>
+
+:::tip[Retour d'état LED (`Code.lua`)]
+Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 16</span> synchronisent le déclenchement de la lecture (`Run`), la sélection des 8 boucles (`Select Loop 1–8`) et les états du filtre et du LFO avec Reason via `Code.lua`.
+:::
+
+## Correspondance des contrôles actifs
+
+<Tabs>
+  <TabItem label="Faders (1–10)">
+| Contrôle Code                            | Paramètre Dr. REX    | Groupe / Usage                               |
+| :--------------------------------------- | :------------------- | :------------------------------------------- |
+| <span class="ctrl-fader">Fader 1</span>  | `Master Level`       | Général — Niveau de sortie Master            |
+| <span class="ctrl-fader">Fader 2</span>  | `Amp Env Attack`     | Enveloppe d'amplitude — Attaque              |
+| <span class="ctrl-fader">Fader 3</span>  | `Amp Env Decay`      | Enveloppe d'amplitude — Déclin               |
+| <span class="ctrl-fader">Fader 4</span>  | `Amp Env Sustain`    | Enveloppe d'amplitude — Maintien             |
+| <span class="ctrl-fader">Fader 5</span>  | `Amp Env Release`    | Enveloppe d'amplitude — Relâchement          |
+| <span class="ctrl-fader">Fader 6</span>  | `Filter Env Amount`  | Enveloppe de filtre — Quantité de modulation |
+| <span class="ctrl-fader">Fader 7</span>  | `Filter Env Attack`  | Enveloppe de filtre — Attaque                |
+| <span class="ctrl-fader">Fader 8</span>  | `Filter Env Decay`   | Enveloppe de filtre — Déclin                 |
+| <span class="ctrl-fader">Fader 9</span>  | `Filter Env Sustain` | Enveloppe de filtre — Maintien               |
+| <span class="ctrl-fader">Fader 10</span> | `Filter Env Release` | Enveloppe de filtre — Relâchement            |
+  </TabItem>
+
+  <TabItem label="Knobs / Encodeurs (1–8)">
+| Contrôle Code                         | Paramètre Dr. REX       | Groupe / Usage                                 |
+| :------------------------------------ | :---------------------- | :--------------------------------------------- |
+| <span class="ctrl-knob">Knob 1</span> | `Osc Env Amount`        | Oscillateur — Modulation par enveloppe         |
+| <span class="ctrl-knob">Knob 2</span> | `Osc Octave`            | Oscillateur — Octave                           |
+| <span class="ctrl-knob">Knob 3</span> | `LFO1 Rate`             | LFO 1 — Vitesse                                |
+| <span class="ctrl-knob">Knob 4</span> | `LFO1 Amount`           | LFO 1 — Intensité                              |
+| <span class="ctrl-knob">Knob 5</span> | `Filter Env Vel Amount` | Vélocité — Modulation de l'enveloppe de filtre |
+| <span class="ctrl-knob">Knob 6</span> | `Amp Vel Amount`        | Vélocité — Modulation de l'amplitude           |
+| <span class="ctrl-knob">Knob 7</span> | `Loop Transpose`        | Boucle — Transposition                         |
+| <span class="ctrl-knob">Knob 8</span> | `Loop Level`            | Boucle — Niveau                                |
+  </TabItem>
+
+  <TabItem label="Buttons (1–16)">
+| Bouton Code                                | Paramètre Dr. REX      | Fonction                                    |
+| :----------------------------------------- | :--------------------- | :------------------------------------------ |
+| <span class="ctrl-button">Button 1</span>  | `Run`                  | Démarrer / arrêter la lecture de la boucle  |
+| <span class="ctrl-button">Button 2</span>  | `Select Loop 1`        | Sélectionner l'emplacement de boucle 1      |
+| <span class="ctrl-button">Button 3</span>  | `Select Loop 2`        | Sélectionner l'emplacement de boucle 2      |
+| <span class="ctrl-button">Button 4</span>  | `Select Loop 3`        | Sélectionner l'emplacement de boucle 3      |
+| <span class="ctrl-button">Button 5</span>  | `Select Loop 4`        | Sélectionner l'emplacement de boucle 4      |
+| <span class="ctrl-button">Button 6</span>  | `Select Loop 5`        | Sélectionner l'emplacement de boucle 5      |
+| <span class="ctrl-button">Button 7</span>  | `Select Loop 6`        | Sélectionner l'emplacement de boucle 6      |
+| <span class="ctrl-button">Button 8</span>  | `Select Loop 7`        | Sélectionner l'emplacement de boucle 7      |
+| <span class="ctrl-button">Button 9</span>  | `Select Loop 8`        | Sélectionner l'emplacement de boucle 8      |
+| <span class="ctrl-button">Button 10</span> | `Trigger Next Setting` | Mode de déclenchement de la boucle suivante |
+| <span class="ctrl-button">Button 11</span> | `Filter On/Off`        | Activer / désactiver le filtre              |
+| <span class="ctrl-button">Button 12</span> | `Filter Mode`          | Changer le type de filtre                   |
+| <span class="ctrl-button">Button 13</span> | `LFO Sync Enable`      | Synchronisation tempo du LFO                |
+| <span class="ctrl-button">Button 14</span> | `LFO1 Wave`            | Forme d'onde du LFO 1                       |
+| <span class="ctrl-button">Button 15</span> | `LFO1 Dest`            | Destination de modulation du LFO 1          |
+| <span class="ctrl-button">Button 16</span> | `Enable Loop Playback` | Activer / désactiver la lecture en boucle   |
+  </TabItem>
+
+  <TabItem label="Macro XY, Navigation & Molettes">
+| Contrôle Code                        | Paramètre Dr. REX       | Comportement                                              |
+| :----------------------------------- | :---------------------- | :-------------------------------------------------------- |
+| <span class="ctrl-xy">Macro X</span> | `Filter Freq`           | Fréquence de coupure du filtre (axe X)                    |
+| <span class="ctrl-xy">Macro Y</span> | `Filter Res`            | Résonance du filtre (axe Y)                               |
+| **Back Button**                      | `Select Next Patch`     | Patch suivant *(assigné sur Back dans le remotemap)*      |
+| **Forward Button**               | `Select Previous Patch` | Patch précédent *(assigné sur Forward dans le remotemap)* |
+| **Pitch Bend**                       | `Pitch Bend`            | Molette Pitch                                             |
+| **Modulation**                       | `Mod Wheel`             | Molette de modulation                                     |
+  </TabItem>
+</Tabs>
+
+## Paramètres disponibles non actifs (`//Map`)
+
+Les paramètres suivants figurent en commentaire (`//Map`) dans ton fichier pour **Dr. REX Loop Player** :
+
+* **Synthèse, filtre & modulations :** `Transpose`, `Osc Fine Tune`, `Polyphony`, `Pitch Bend Range`, `Filter Freq Mod Wheel Amount`, `Filter Res Mod Wheel Amount`, `Filter Decay Vel Amount`, `Filter Decay Mod Wheel Amount`, `High Quality Interpolation`, `Low Bandwidth`, `Low Bandwidth On/Off`.
+* **Gestion des boucles & tranches (`Slices`) :** `Follow Loop Playback`, `Selected Loop Slot`, `Selected Loop in Editor`, `Notes to Slot`, `Select Patch Delta`, `Patch Name`, `Device Name`, `Note On Indicator`.
+* **Déclencheurs MIDI & notes internes :** `C-1`, `C#-1`, `G0`, `C1`, `C#1`, `D1`, `D#1`, `E1`, `F1`, `F#1`, `G1`, `G#1`, `A1`, `A#1`, `B1`.
+* **Sections, banques, variations & affichage :** `theMode=Osc` / `Slice` / `Filter` / `FilterEnv` / `FilterEnv2` / `LFO` / `LFO2` / `Amp` / `Amp2`, `Layers=Osc` / `Filter` / `LFO` / `Amp` / `Ctrls` / `Envs`, `ControlSet=Main` / `Amp` / `Filter` / `LFO`, `Filter_vars=Env` / `Flt`, `Variation=Env` / `Mod`, `Keyboard Shortcut Variations=FilterMod` / `Env` / `Osc` / `LFOamp` / `Filter` / `Extras` / `v1`..`v3`, `1–5 & 7–8 Rec Bank 1`, `Display=DeviceName` / `ParaName`, `Flip=Flipped` / `Normal` / `Flip On` / `Flip Off`, `Shift=ShiftDown` / `ShiftUp`, `ShiftState=ShiftON` / `ShiftOFF`, `Active=On` / `Off`, `Blue/Green/White/RedClickState`, `X`, `2_1`..`8_5`.
