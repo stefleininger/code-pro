@@ -1,22 +1,33 @@
-/* Couleurs adaptées aux thèmes clair et sombre de Starlight */
+/* Code couleur des familles de contrôles du M-Audio Code.
+   Les pastilles reprennent les couleurs physiques du contrôleur :
+   bleu = faders, orange = encodeurs, vert = boutons, violet = pad XY. */
+.ctrl-fader,
+.ctrl-knob,
+.ctrl-button,
+.ctrl-xy {
+  display: inline-block;
+  padding: 0 0.45em;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+  background: color-mix(in srgb, currentColor 12%, transparent);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
 .ctrl-fader {
   color: #0055CC;
-  font-weight: 600;
 }
 
 .ctrl-knob {
   color: #C84B00;
-  font-weight: 600;
 }
 
 .ctrl-button {
   color: #007A4D;
-  font-weight: 600;
 }
 
 .ctrl-xy {
   color: #9B51E0;
-  font-weight: 600;
 }
 
 :root[data-theme='dark'] .ctrl-fader {
@@ -33,4 +44,64 @@
 
 :root[data-theme='dark'] .ctrl-xy {
   color: #c084fc;
+}
+
+/* Captures d'écran des fiches d'extensions */
+.fiche-img {
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.5rem;
+}
+
+/* Tableaux de correspondances : lecture plus dense et régulière */
+.sl-markdown-content table {
+  font-size: var(--sl-text-sm);
+}
+
+.sl-markdown-content td {
+  vertical-align: top;
+}
+
+/* Chiffres clés de la page d'accueil */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.75rem;
+  background: var(--sl-color-gray-7, var(--sl-color-bg));
+  text-align: center;
+}
+
+.stat-value {
+  font-size: var(--sl-text-2xl);
+  font-weight: 700;
+  color: var(--sl-color-accent-high);
+}
+
+.stat-label {
+  font-size: var(--sl-text-sm);
+  color: var(--sl-color-gray-2);
+}
+
+/* Barre d'avancement de la documentation */
+.progress {
+  height: 0.75rem;
+  margin: 1rem 0;
+  border-radius: 999px;
+  background: var(--sl-color-gray-6);
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--sl-color-accent);
 }

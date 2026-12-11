@@ -8,16 +8,14 @@ sidebar:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import { Image } from 'astro:assets';
 import kongImg from '../../../assets/extensions/kong-drum-designer.webp';
 
 - **Scope Reason :** `Propellerheads` / `Kong Drum Designer`
 - **Type :** Boîte à rythmes / Synthétiseur de percussions 16 pads (Drum Modules, Bus FX, Master FX)
 - **Contrôles actifs mappés :** 19 <span class="ctrl-fader">Faders</span>, 16 <span class="ctrl-knob">Knobs</span> (encodeurs), 16 <span class="ctrl-button">Buttons</span>, <span class="ctrl-xy">Macro X / Macro Y</span>, navigation patch (`Back` / `Forward`), molettes  et 16 déclencheurs de lecture (`Pad 1–16 Hit Indication`)
 
-<img
-  src={kongImg.src}
-  alt="Interface de Kong Drum Designer dans Reason Studio avec ses 16 pads, modules de batterie et effets"
-/>
+<Image src={kongImg} alt="Interface de Kong Drum Designer dans Reason Studio avec ses 16 pads, modules de batterie et effets" width={1200} format="webp" loading="lazy" class="fiche-img" />
 
 :::tip[Retour d'état LED (`Code25.lua`)]
 Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 16</span> bénéficient d'un retour d'état lumineux reflétant l'état **Mute** de chacun des 16 pads dans Reason et les signaux `Pad 1 Hit Indication` à `Pad 16 Hit Indication` (`Drum 1–16 is playing`) permettent de synchroniser les retours visuels et d'état avec Reason.
@@ -123,9 +121,9 @@ Pad activé dans Redrum = Orange
   </TabItem>
 </Tabs>
 
-## Paramètres disponibles non actifs
+## Paramètres disponibles non actifs (`//Map`)
 
-Les paramètres suivants figurent en commentaire (`//Map`) dans ton fichier pour **Kong Drum Designer** :
+Les paramètres suivants figurent en commentaire (`//Map`) dans le fichier `Code 25.remotemap` pour **Kong Drum Designer** :
 
 - **Réglages par canal (`Drum 1` à `Drum 16`) :** `Drum 1–16 Decay Offset`, `Drum 1–16 Pan`, `Drum 1–16 Tone`, `Drum 1–16 Bus FX Send`, `Drum 1–16 Aux 1 Send`, `Drum 1–16 Aux 2 Send`, `Pad 1–16 Solo`, `Pad 1–16 Hit Indication`, `Set all Mutes and Solos to Off`.
 - **Modules Drum (`DM` — Drum 1 à 16) :** `Drum 1–16 DM On`, `Drum 1–16 DM Level`, `Drum 1–16 DM Pitch`, `Drum 1–16 DM Decay`, `Drum 1–16 DM Variable`, `DrumPad=D1` à `DrumPad=D16`, `DrumPad=DMaster`.

@@ -5,75 +5,62 @@ sidebar:
   order: 0
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
 
 Cette section regroupe les correspondances de contrôles entre le clavier **M-Audio Code** (`Code25.lua` et fichiers `.remotemap`) et les instruments, percussions et effets du rack **Reason Studio 14**.
 
 Sur l'ensemble des fiches, les couleurs reprennent les familles physiques du **Code** : <span class="ctrl-fader">Fader</span>, <span class="ctrl-knob">Knob</span>, <span class="ctrl-button">Button</span> et <span class="ctrl-xy">Pad / Macro XY</span> et le comportement du retour visuel des boutons et des pads.
 
+## Avancement de la documentation
+
+<div class="progress" role="img" aria-label="6 fiches publiées sur 28 appareils au périmètre du projet">
+  <div class="progress-bar" style="width: 21%"></div>
+</div>
+
+**6 fiches publiées sur 28 appareils** au périmètre du projet. Bonne nouvelle : sur les 22 appareils restants, **17 sont déjà mappés** dans le fichier `Code 25.remotemap` — il ne reste « que » leurs fiches à rédiger. Les nombres ci-dessous sont les correspondances actives comptées dans le fichier de mapping v2.0.1.
+
 ## Extensions déjà documentées
 
 <CardGrid>
-  <Card title="Europa" icon="seti:audio">
-    Synthétiseur spectral (3 moteurs, filtre, enveloppe d'amplitude, effets).
-    <br />
-    <a href="/code-pro/extensions/europa/">Voir la fiche Europa →</a>
-  </Card>
-  <Card title="Acoustic Guitarist" icon="seti:audio">
-    Guitare acoustique à motifs et réglages de jeu (`Volume`, `Character`, `Style`, `Latch`).
-    <br />
-    <a href="/code-pro/extensions/acoustic-guitarist/">Voir la fiche Acoustic Guitarist →</a>
-  </Card>
-  <Card title="Kong Drum Designer" icon="seti:audio">
-    Boîte à rythmes 16 pads (`Drum Level`, `Pitch Offset`, `Pad Mute`, `Macro XY`).
-    <br />
-    <a href="/code-pro/extensions/kong-drum-designer/">Voir la fiche Kong Drum Designer →</a>
-  </Card>
-  <Card title="Redrum Drum Computer" icon="seti:audio">
-    Séquenceur à motifs 10 canaux (`Drum Level`, `Pan`, `Pitch`, `Mute`, `Run`, `Pattern`).
-    <br />
-    <a href="/code-pro/extensions/redrum-drum-computer/">Voir la fiche Redrum Drum Computer →</a>
-  </Card>
-  <Card title="Dr. REX Loop Player" icon="seti:audio">
-    Lecteur de boucles REX et synthétiseur intégré (`Amp/Filter Env`, `LFO`, `Select Loop 1–8`, `Filter XY`).
-    <br />
-    <a href="/code-pro/extensions/dr-rex-loop-player/">Voir la fiche Dr. REX Loop Player →</a>
-  </Card>
-  <Card title="Polytone" icon="seti:audio">
-    Synthétiseur polyphonique double couche (`Master Volume`, `Layer Balance`, `Couches A/B`, `Macro XY`).
-    <br />
-    <a href="/code-pro/extensions/polytone/">Voir la fiche Polytone →</a>
-  </Card>
+  <LinkCard title="Europa" description="Synthétiseur spectral (3 moteurs, filtre, enveloppe d'amplitude, effets) — 58 correspondances." href="/code-pro/extensions/europa/" />
+  <LinkCard title="Kong Drum Designer" description="Boîte à rythmes 16 pads (Drum Level, Pitch Offset, Pad Mute, Macro XY) — 73 correspondances." href="/code-pro/extensions/kong-drum-designer/" />
+  <LinkCard title="Redrum Drum Computer" description="Séquenceur à motifs 10 canaux (Drum Level, Pan, Pitch, Mute, Run, Pattern) — 64 correspondances." href="/code-pro/extensions/redrum-drum-computer/" />
+  <LinkCard title="Polytone" description="Synthétiseur polyphonique double couche (Master Volume, Layer Balance, Couches A/B, Macro XY) — 57 correspondances." href="/code-pro/extensions/polytone/" />
+  <LinkCard title="Dr. REX Loop Player" description="Lecteur de boucles REX et synthétiseur intégré (Amp/Filter Env, LFO, Select Loop 1–8, Filter XY) — 40 correspondances." href="/code-pro/extensions/dr-rex-loop-player/" />
+  <LinkCard title="Acoustic Guitarist" description="Guitare acoustique à motifs et réglages de jeu (Volume, Character, Style, Latch) — 16 correspondances." href="/code-pro/extensions/acoustic-guitarist/" />
 </CardGrid>
 
-## Prochaines extensions à ajouter
+## Déjà mappés — fiches à rédiger
 
-Liste des principaux périphériques natifs et Rack Extensions de **Reason 14** à documenter au fil de la création des fichiers `.remotemap` :
+Ces appareils répondent déjà au Code avec le mapping v2.0.1 ; leurs fiches détaillées sont le prochain chantier de documentation.
 
 ### Synthétiseurs & Instruments
-- **Thor** — Synthétiseur polysonic modulaire
-- **Malström** — Synthétiseur graintable
-- **Subtractor** — Synthétiseur analogique soustractif
-- **Monotone** — Synthétiseur de basse
-- **Objekt** — Synthétiseur à modélisation physique
-- **Mimic** — Sampleur créatif
-- **NN-XT** — Sampleur avancé
-- **ID8** — Module d'instruments généralistes
+- **Thor** — Synthétiseur polysonic modulaire · 46 correspondances
+- **Malström** — Synthétiseur graintable · 46 correspondances
+- **Subtractor** — Synthétiseur analogique soustractif · 45 correspondances
+- **Monotone** — Synthétiseur de basse · 40 correspondances
+- **NN-XT** — Sampleur avancé · 14 correspondances
+- **ID8** — Module d'instruments généralistes · 11 correspondances
 
 ### Effets & Traitement du signal
-- **RV-9 Reverb Station** — Nouvelle station de réverbération de Reason 14 (9 algorithmes dont granulaire, spectral et Echoverb)
-- **RV7000 MkII** — Réverbération numérique et à convolution
-- **Scream 4** — Distorsion et saturation multi-modes
-- **The Echo** — Délai stéréo avec modulation et filtrage
-- **Audiomatic** — Processeur d'effets rétro et lo-fi
-- **Synchronous** — Modulateur d'effets rythmiques
-- **Neptune** — Correcteur de hauteur et synthétiseur vocal
-- **Softube Amp & Bass Amp** — Simulations d'amplis guitare et basse
-- **MClass Suite** — Equalizer, Stereo Imager, Compressor et Maximizer
+- **The Echo** — Délai stéréo avec modulation et filtrage · 26 correspondances
+- **Synchronous** — Modulateur d'effets rythmiques · 26 correspondances
+- **Neptune** — Correcteur de hauteur et synthétiseur vocal · 21 correspondances
+- **Scream 4** — Distorsion et saturation multi-modes · 17 correspondances
+- **RV7000 MkII** — Réverbération numérique et à convolution (scope `RV7000 Advanced Reverb`) · 16 correspondances
+- **Softube Amp & Bass Amp** — Simulations d'amplis guitare et basse · 13 + 13 correspondances
+- **MClass Suite** — Equalizer (17), Compressor (9), Maximizer (8) et Stereo Imager (5)
+- **Audiomatic** — Processeur d'effets rétro et lo-fi · 6 correspondances
 
 ### Utilitaires & Players MIDI
-- **Combinator** — Rack combiné avec panneau frontal personnalisable (potentiomètres, faders, boutons)
-- **RPG-8** — Arpégiateur monophonique
+- **Combinator** — Rack combiné avec panneau frontal personnalisable · 36 correspondances
+- **Pulsar** — Double LFO · 21 correspondances
+- **RPG-8** — Arpégiateur monophonique · 13 correspondances
+
+## Pas encore dans le mapping
+
+- **Objekt** — Synthétiseur à modélisation physique
+- **Mimic** — Sampleur créatif
+- **RV-9 Reverb Station** — Station de réverbération de Reason 14 (9 algorithmes dont granulaire, spectral et Echoverb)
 - **Matrix** — Séquenceur à motifs CV/Gate
-- **Pulsar** — Double LFO
 - **Scales & Chords** — Générateur d'accords et de gammes

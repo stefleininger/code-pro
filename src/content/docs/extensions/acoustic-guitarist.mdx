@@ -8,16 +8,14 @@ sidebar:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
-import europaImg from '../../../assets/extensions/acoustic guitarist.webp';
+import { Image } from 'astro:assets';
+import acousticImg from '../../../assets/extensions/acoustic guitarist.webp';
 
 - **Scope Reason :** `Propellerhead Software` / `se.propellerheads.AcousticGuitarist`
 - **Type :** Instrument / Guitare acoustique (patterns, jeu et réglages)
 - **Contrôles actifs mappés :** 5 <span class="ctrl-fader">Faders</span>, 4 <span class="ctrl-knob">Knobs</span> (encodeurs), 5 <span class="ctrl-button">Buttons</span> et navigation patch (`Back` / `Forward`)
 
-<img
-  src={europaImg.src}
-  alt="Interface de l'instrument Acoustic Guitarist"
-/>
+<Image src={acousticImg} alt="Interface de l'instrument Acoustic Guitarist dans Reason Studio avec ses motifs de guitare et ses réglages de jeu" width={1200} format="webp" loading="lazy" class="fiche-img" />
 
 :::tip[Retour d'état LED (`Code25.lua`)]
 Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 5</span> bénéficient d'un retour d'état lumineux géré par `Code25.lua` selon l'état des paramètres dans Reason.
