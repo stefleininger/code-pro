@@ -8,16 +8,14 @@ sidebar:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import { Image } from 'astro:assets';
 import europaImg from '../../../assets/extensions/europa.webp';
 
 - **Scope Reason :** `Propellerhead Software` / `se.propellerheads.Europa`
 - **Type :** Synthétiseur spectral (3 moteurs d'oscillateurs, filtre, enveloppe d'amplitude, effets)
 - **Contrôles actifs mappés :** 20 <span class="ctrl-fader">Faders</span>, 16 <span class="ctrl-knob">Knobs</span> (encodeurs), 16 <span class="ctrl-button">Buttons</span>, <span class="ctrl-xy">Pad X / Pad Y</span>, navigation patch (`Back` / `Forward`) et molettes
 
-<img
-  src={europaImg.src}
-  alt="Interface du synthétiseur Europa dans Reason Studio montrant les moteurs, filtres, enveloppes et effets"
-/>
+<Image src={europaImg} alt="Interface du synthétiseur Europa dans Reason Studio montrant les moteurs, filtres, enveloppes et effets" width={1200} format="webp" loading="lazy" class="fiche-img" />
 
 :::tip[Retour d'état LED (`Code25.lua`)]
 Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 16</span> disposent d'un retour d'état lumineux géré par `Code25.lua` selon l'état des paramètres dans Reason (moteurs, routages filtre, unisson, harmoniques et effets).
@@ -105,9 +103,9 @@ Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Butto
   </TabItem>
 </Tabs>
 
-## Paramètres disponibles non actifs
+## Paramètres disponibles non actifs (`//Map`)
 
-Les paramètres suivants figurent en commentaire (`//Map`) dans ton fichier pour **Europa** :
+Les paramètres suivants figurent en commentaire (`//Map`) dans le fichier `Code 25.remotemap` pour **Europa** :
 
 - **Oscillateur 1 :** `Osc1 Shape Amt`, `Osc1 Mod1 Amt`, `Osc1 Mod2 Amt`, `Osc1 Harm Pos`, `Osc1 Mod1 On`, `Osc1 Mod2 On`, `Osc1 Mod1`, `Osc1 Mod1 Mod`, `Osc1 Mod2 Mod`, `Osc1 Shape Vel`, `Osc1 Filter Mod`, `Osc1 Unison Mode`, `Osc1 Filter`, `Osc1 Wave`, `Osc1 Pan`, `Osc1 Semi`.
 - **Oscillateur 2 :** `Osc2 Shape Amt`, `Osc2 Mod1 Amt`, `Osc2 Mod2 Amt`, `Osc2 Harm Pos`, `Osc2 Mod1 On`, `Osc2 Mod2 On`, `Osc2 Shape Vel`, `Osc2 Filter Mod`, `Osc2 Unison Mode`, `Osc2 Filter`, `Osc2 Wave`, `Osc2 Oct`, `Osc2 Pan`.

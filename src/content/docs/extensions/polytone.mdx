@@ -8,16 +8,14 @@ sidebar:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import { Image } from 'astro:assets';
 import polytoneImg from '../../../assets/extensions/polytone.webp';
 
 - **Scope Reason :** `Propellerhead Software` / `se.propellerheads.Polytone`
 - **Type :** Synthétiseur polyphonique double couche (Couches A et B, filtres, enveloppes d'amplitude, LFO global, Chorus & Reverb)
 - **Contrôles actifs mappés :** 20 <span class="ctrl-fader">Faders</span>, 16 <span class="ctrl-knob">Knobs</span> (encodeurs), 15 <span class="ctrl-button">Buttons</span> (`Button 16` libre), <span class="ctrl-xy">Macro X / Macro Y</span>, navigation patch (`Back` / `Forward`) et molettes
 
-<img
-  src={polytoneImg.src}
-  alt="Interface du synthétiseur Polytone dans Reason Studio avec ses deux couches A et B, oscillateurs, filtres et effets"
-/>
+<Image src={polytoneImg} alt="Interface du synthétiseur Polytone dans Reason Studio avec ses deux couches A et B, oscillateurs, filtres et effets" width={1200} format="webp" loading="lazy" class="fiche-img" />
 
 :::tip[Retour d'état LED (`Code25.lua`)]
 Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 15</span> bénéficient d'un retour d'état lumineux géré par `Code25.lua` selon l'état des sélections, modes et formes d'onde dans Reason.
@@ -106,7 +104,7 @@ Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Butto
 
 ## Paramètres disponibles non actifs (`//Map`)
 
-Les paramètres suivants figurent en commentaire (`//Map`) dans ton fichier pour **Polytone** :
+Les paramètres suivants figurent en commentaire (`//Map`) dans le fichier `Code 25.remotemap` pour **Polytone** :
 
 - **Oscillateurs & bruit :** `Osc 1 Shape A`, `Osc 2 Shape A`, `Osc Mix A`, `Osc 1 Shape B`, `Osc 2 Shape B`, `Osc Mix B`, `Noise Level B`.
 - **Enveloppes de filtre (Couches A & B) :** `Filter Env Attack A`, `Filter Env Decay A`, `Filter Env Sustain A`, `Filter Env Release A`, `Filter Env Attack B`, `Filter Env Decay B`, `Filter Env Sustain B`, `Filter Env Release B`.

@@ -17,6 +17,17 @@ export default defineConfig({
 			    dark: './src/assets/logo_dark.svg',
 			},
 			customCss: ['./src/styles/custom.css'],
+			social: [
+				{
+					icon: 'github',
+					label: 'GitHub — dépôt du site',
+					href: 'https://github.com/stefleininger/code-pro',
+				},
+			],
+			editLink: {
+				baseUrl: 'https://github.com/stefleininger/code-pro/edit/main/',
+			},
+			lastUpdated: true,
 			defaultLocale: 'root',
 			locales: {
 				root: {
@@ -26,12 +37,43 @@ export default defineConfig({
 			},
 			sidebar: [
 				{
-					label: 'Démarrage & Installation',
-					items: [{ autogenerate: { directory: 'guides' } }],
+					label: 'Démarrage',
+					items: [{ label: 'Démarrage & Installation', slug: 'guides/installation' }],
 				},
 				{
 					label: 'Extensions du Rack',
-					items: [{ autogenerate: { directory: 'extensions' } }],
+					items: [
+						{ label: "Vue d'ensemble & feuille de route", slug: 'extensions/introduction' },
+						{
+							label: 'Synthétiseurs',
+							items: [{ slug: 'extensions/europa' }, { slug: 'extensions/polytone' }],
+						},
+						{
+							label: 'Percussions & boucles',
+							items: [
+								{ slug: 'extensions/kong-drum-designer' },
+								{ slug: 'extensions/redrum-drum-computer' },
+								{ slug: 'extensions/dr-rex-loop-player' },
+							],
+						},
+						{
+							label: 'Instruments',
+							items: [{ slug: 'extensions/acoustic-guitarist' }],
+						},
+					],
+				},
+				{
+					label: 'Le projet',
+					items: [
+						{
+							label: 'Télécharger le mapping',
+							link: 'https://github.com/stefleininger/M-Audio-CODE-Pro-For-Reason-Studio',
+						},
+						{
+							label: 'Signaler une erreur',
+							link: 'https://github.com/stefleininger/code-pro/issues/new',
+						},
+					],
 				},
 			],
 		}),

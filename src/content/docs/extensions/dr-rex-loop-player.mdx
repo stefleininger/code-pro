@@ -1,6 +1,6 @@
 ---
-title: Dr. OctoREX
-description: Mapping complet des contrôles M-Audio Code pour Dr. OctoREX dans Reason Studio.
+title: Dr. REX Loop Player
+description: Mapping complet des contrôles M-Audio Code pour Dr. REX Loop Player (Dr. Octo Rex) dans Reason Studio.
 sidebar:
   badge:
     text: Boucles & Sampleur
@@ -8,16 +8,14 @@ sidebar:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import { Image } from 'astro:assets';
 import drRexImg from '../../../assets/extensions/dr-rex-loop-player.webp';
 
 - **Scope Reason :** `Propellerheads` / `Dr.REX Loop Player`
 - **Type :** Lecteur de boucles REX et synthétiseur soustractif intégré (enveloppes Amp/Filter, LFO, 8 slots de boucles)
 - **Contrôles actifs mappés :** 10 <span class="ctrl-fader">Faders</span>, 8 <span class="ctrl-knob">Knobs</span> (encodeurs), 16 <span class="ctrl-button">Buttons</span>, <span class="ctrl-xy">Macro X / Macro Y</span>, navigation patch (`Back` / `Forward`) et molettes
 
-<img
-  src={drRexImg.src}
-  alt="Interface de Dr. REX Loop Player dans Reason Studio avec ses enveloppes, son filtre, son LFO et ses emplacements de boucles"
-/>
+<Image src={drRexImg} alt="Interface de Dr. REX Loop Player dans Reason Studio avec ses enveloppes, son filtre, son LFO et ses emplacements de boucles" width={1200} format="webp" loading="lazy" class="fiche-img" />
 
 :::tip[Retour d'état LED (`Code25.lua`)]
 Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 16</span> synchronisent le déclenchement de la lecture (`Run`), la sélection des 8 boucles (`Select Loop 1–8`) et les états du filtre et du LFO avec Reason via `Code25.lua`.
@@ -89,7 +87,7 @@ Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Butto
 
 ## Paramètres disponibles non actifs (`//Map`)
 
-Les paramètres suivants figurent en commentaire (`//Map`) dans ton fichier pour **Dr. REX Loop Player** :
+Les paramètres suivants figurent en commentaire (`//Map`) dans le fichier `Code 25.remotemap` pour **Dr. REX Loop Player** :
 
 * **Synthèse, filtre & modulations :** `Transpose`, `Osc Fine Tune`, `Polyphony`, `Pitch Bend Range`, `Filter Freq Mod Wheel Amount`, `Filter Res Mod Wheel Amount`, `Filter Decay Vel Amount`, `Filter Decay Mod Wheel Amount`, `High Quality Interpolation`, `Low Bandwidth`, `Low Bandwidth On/Off`.
 * **Gestion des boucles & tranches (`Slices`) :** `Follow Loop Playback`, `Selected Loop Slot`, `Selected Loop in Editor`, `Notes to Slot`, `Select Patch Delta`, `Patch Name`, `Device Name`, `Note On Indicator`.

@@ -8,13 +8,37 @@ hero:
     - text: Guide d'installation
       link: /code-pro/guides/installation/
       icon: right-arrow
+    - text: Télécharger le mapping
+      link: https://github.com/stefleininger/M-Audio-CODE-Pro-For-Reason-Studio
+      icon: external
+      variant: minimal
     - text: Voir les extensions
-      link: /code-pro/extensions/introduction
+      link: /code-pro/extensions/introduction/
       icon: seti:crystal
       variant: minimal
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+<div class="stats-grid">
+  <div class="stat"><span class="stat-value">6</span><span class="stat-label">fiches d'extensions détaillées</span></div>
+  <div class="stat"><span class="stat-value">308</span><span class="stat-label">correspondances actives documentées</span></div>
+  <div class="stat"><span class="stat-value">17</span><span class="stat-label">appareils déjà mappés, fiches à rédiger</span></div>
+  <div class="stat"><span class="stat-value">v2.0.1</span><span class="stat-label">version actuelle du mapping</span></div>
+</div>
+
+## Fiches d'extensions
+
+Chaque fiche détaille, famille de contrôles par famille de contrôles, ce que pilote le Code sur le périphérique : faders, encodeurs, boutons et retour LED, pavé XY.
+
+<CardGrid>
+  <LinkCard title="Europa" description="Synthétiseur spectral — 58 correspondances actives." href="/code-pro/extensions/europa/" />
+  <LinkCard title="Kong Drum Designer" description="Boîte à rythmes 16 pads — 73 correspondances actives." href="/code-pro/extensions/kong-drum-designer/" />
+  <LinkCard title="Redrum Drum Computer" description="Séquenceur à motifs 10 canaux — 64 correspondances actives." href="/code-pro/extensions/redrum-drum-computer/" />
+  <LinkCard title="Polytone" description="Synthétiseur polyphonique double couche — 57 correspondances actives." href="/code-pro/extensions/polytone/" />
+  <LinkCard title="Dr. REX Loop Player" description="Lecteur de boucles REX — 40 correspondances actives." href="/code-pro/extensions/dr-rex-loop-player/" />
+  <LinkCard title="Acoustic Guitarist" description="Guitare acoustique à motifs — 16 correspondances actives." href="/code-pro/extensions/acoustic-guitarist/" />
+</CardGrid>
 
 ## Ce que couvre ce projet
 
@@ -32,3 +56,7 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
     Tapez le nom d'une extension ou d'un paramètre Reason dans la barre de recherche pour trouver immédiatement le contrôle physique associé.
   </Card>
 </CardGrid>
+
+## Participer
+
+Une correspondance incorrecte, un contrôle qui ne réagit pas comme décrit, une extension à documenter en priorité ? [Ouvrez un ticket sur GitHub](https://github.com/stefleininger/code-pro/issues/new) ou proposez directement une correction via le lien « Modifier cette page » en bas de chaque fiche. Les fichiers de mapping eux-mêmes (`Code25.lua` et `Code 25.remotemap`) vivent dans le [dépôt du mapping](https://github.com/stefleininger/M-Audio-CODE-Pro-For-Reason-Studio).

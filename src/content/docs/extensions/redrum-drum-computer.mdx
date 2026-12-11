@@ -8,16 +8,14 @@ sidebar:
 ---
 
 import { Tabs, TabItem } from '@astrojs/starlight/components';
+import { Image } from 'astro:assets';
 import redrumImg from '../../../assets/extensions/redrum-drum-computer.webp';
 
 - **Scope Reason :** `Propellerheads` / `Redrum Drum Computer`
 - **Type :** Boîte à rythmes / Séquenceur à motifs 10 canaux (`Drum 1` à `Drum 10`)
 - **Contrôles actifs mappés :** 20 <span class="ctrl-fader">Faders</span>, 16 <span class="ctrl-knob">Knobs</span> (encodeurs), 16 <span class="ctrl-button">Buttons</span>, navigation patch (`Back` / `Forward`) et 10 déclencheurs de lecture (`Redrum 1–10 Hit`)
 
-<img
-  src={redrumImg.src}
-  alt="Interface de Redrum Drum Computer dans Reason Studio avec ses 10 canaux, séquenceur à pas et motifs"
-/>
+<Image src={redrumImg} alt="Interface de Redrum Drum Computer dans Reason Studio avec ses 10 canaux, séquenceur à pas et motifs" width={1200} format="webp" loading="lazy" class="fiche-img" />
 
 :::tip[Retour d'état LED & déclencheurs (`Code25.lua`)]
 Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 16</span> et les signaux `Redrum 1 Hit` à `Redrum 10 Hit` (`Drum 1–10 is playing`) permettent de synchroniser les retours visuels et d'état avec Reason.
@@ -114,9 +112,9 @@ Pad activé dans Redrum = Orange
   </TabItem>
 </Tabs>
 
-## Paramètres disponibles non actifs
+## Paramètres disponibles non actifs (`//Map`)
 
-Les paramètres suivants figurent en commentaire (`//Map`) dans ton fichier pour **Redrum Drum Computer** :
+Les paramètres suivants figurent en commentaire (`//Map`) dans le fichier `Code 25.remotemap` pour **Redrum Drum Computer** :
 
 * **Canaux & longueurs (`Drum 1` à `Drum 10`) :** `Drum 2–7 Length`, `Drum 1–10 Vel to Level`, `Drum 1–10 Send 1 Amount`, `Drum 1–10 Send 2 Amount`, `Drum 1–10 Decay/Gate Mode`, `Drum 1–10 Solo`, `Drum 1–10 is playing`, `Drum 1–2 & 10 Tone`, `Drum 1–2 & 10 Vel to Tone`, `Channel 1–10 Play`, `Channel 1–10 Sample`, `Channel 8 and 9 Exclusive`.
 * **Échantillon, pitch bend & modulation par canal :** `Drum 3–5 & 8–9 Sample Start`, `Drum 3–5 & 8–9 Vel to Sample Start`, `Drum 6–7 Pitch Bend Rate`, `Drum 6–7 Vel to Pitch Bend`, `Drum 6–7 Pitch Bend Amount`, `Select Drum 1–4 & 9–10`.

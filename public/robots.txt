@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stefleininger.github.io/code-pro/sitemap-index.xml

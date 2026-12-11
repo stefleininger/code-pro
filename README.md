@@ -26,7 +26,7 @@ Un `docker-compose.yml` est fourni pour lancer le serveur de développement dans
 
 ## Déploiement
 
-Chaque push sur la branche `main` déclenche le workflow GitHub Actions `.github/workflows/deploy.yml`, qui construit le site et le publie sur GitHub Pages.
+Chaque push sur la branche `main` déclenche le workflow GitHub Actions `.github/workflows/deploy.yml`, qui construit le site et le publie sur GitHub Pages. Les pull requests sont vérifiées par `.github/workflows/ci.yml` (installation des dépendances puis build complet) avant fusion.
 
 ## Structure
 
