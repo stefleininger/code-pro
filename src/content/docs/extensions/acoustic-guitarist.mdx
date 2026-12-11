@@ -1,0 +1,59 @@
+---
+title: Acoustic Guitarist
+description: Mapping des contrôles M-Audio Code pour l'extension Acoustic Guitarist dans Reason Studio.
+sidebar:
+  badge:
+    text: Instrument
+    variant: note
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import europaImg from '../../../assets/extensions/acoustic guitarist.webp';
+
+- **Scope Reason :** `Propellerhead Software` / `se.propellerheads.AcousticGuitarist`
+- **Type :** Instrument / Guitare acoustique (patterns, jeu et réglages)
+- **Contrôles actifs mappés :** 5 <span class="ctrl-fader">Faders</span>, 4 <span class="ctrl-knob">Knobs</span> (encodeurs), 5 <span class="ctrl-button">Buttons</span> et navigation patch (`Back` / `Forward`)
+
+<img
+  src={europaImg.src}
+  alt="Interface de l'instrument Acoustic Guitarist"
+/>
+
+:::tip[Retour d'état LED (`Code25.lua`)]
+Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 5</span> bénéficient d'un retour d'état lumineux géré par `Code25.lua` selon l'état des paramètres dans Reason.
+:::
+
+## Correspondance des contrôles actifs
+
+<Tabs>
+  <TabItem label="Faders (1–5)">
+| Contrôle Code 25                        | Paramètre Acoustic Guitarist | Usage                     |
+| :-------------------------------------- | :--------------------------- | :------------------------ |
+| <span class="ctrl-fader">Fader 1</span> | `Volume`                     | Niveau de sortie          |
+| <span class="ctrl-fader">Fader 2</span> | `Position`                   | Position / placement      |
+| <span class="ctrl-fader">Fader 3</span> | `Swing`                      | Balance / swing rythmique |
+| <span class="ctrl-fader">Fader 4</span> | `Feel`                       | Sensation / nuance de jeu |
+| <span class="ctrl-fader">Fader 5</span> | `Shimmer`                    | Dosage effet Shimmer      |
+  </TabItem>
+
+  <TabItem label="Knobs / Encodeurs (1–4)">
+| Contrôle Code 25                      | Paramètre Acoustic Guitarist | Usage                  |
+| :------------------------------------ | :--------------------------- | :--------------------- |
+| <span class="ctrl-knob">Knob 1</span> | `Character`                  | Caractère sonore       |
+| <span class="ctrl-knob">Knob 2</span> | `Style`                      | Style de jeu / pattern |
+| <span class="ctrl-knob">Knob 3</span> | `Attack`                     | Attaque                |
+| <span class="ctrl-knob">Knob 4</span> | `Key`                        | Tonalité / gamme       |
+  </TabItem>
+
+  <TabItem label="Buttons & Navigation">
+| Contrôle Code 25                                | Paramètre Acoustic Guitarist | Fonction                          |
+| :---------------------------------------------- | :--------------------------- | :-------------------------------- |
+| <span class="ctrl-button">Button 1</span>       | `Type`                       | Type / mode                       |
+| <span class="ctrl-button">Button 2</span>       | `Fret Noise`                 | Bruits de frettes                 |
+| <span class="ctrl-button">Button 3</span>       | `Low Tune`                   | Accordage grave                   |
+| <span class="ctrl-button">Button 4</span>       | `Latch`                      | Maintien / verrouillage (`Latch`) |
+| <span class="ctrl-button">Button 5</span>       | `Doubling`                   | Doublage                          |
+| **Back Button**    | `Select Previous Patch`      | Patch précédent                   |
+| **Forward Button** | `Select Next Patch`          | Patch suivant                     |
+  </TabItem>
+</Tabs>

@@ -1,0 +1,60 @@
+---
+title: Démarrage & Installation
+description: Installer les fichiers de mapping du M-Audio Code dans Reason Studio et vérifier que le contrôleur pilote bien le rack.
+sidebar:
+  order: 1
+---
+
+import { Steps, Aside } from '@astrojs/starlight/components';
+
+Ce guide installe les fichiers de mapping du contrôleur **M-Audio Code** dans **Reason Studio** (documentation rédigée pour Reason 14) : le script codec `Code25.lua` et le fichier de mapping `Code 25.remotemap` — attention à l'espace dans le nom — qui relient les faders, encodeurs, boutons et le pavé XY du Code aux périphériques du rack.
+
+Les fichiers de mapping vivent dans le dépôt [M-Audio-CODE-Pro-For-Reason-Studio](https://github.com/stefleininger/M-Audio-CODE-Pro-For-Reason-Studio) (version v2.0.1), dans le dossier `code25/` : `Code25.lua` et `Code 25.remotemap`, sans autre fichier associé. Ce site-ci documente, extension par extension, ce que chaque contrôle pilote une fois le mapping installé.
+
+## Prérequis
+
+- Reason Studio installé (Reason 14 pour la version documentée ici).
+- Un contrôleur M-Audio Code branché en USB et reconnu par le système.
+- Les fichiers de mapping téléchargés depuis le dépôt ci-dessus.
+
+## Installation
+
+<Steps>
+
+1. **Fermez Reason complètement.** Reason ne lit les codecs et les maps Remote qu'au démarrage : installer les fichiers pendant qu'il tourne ne produira aucun effet visible.
+
+2. **Sauvegardez les fichiers d'origine** si une version du mapping est déjà installée : renommez-les en `Code25.lua.bak` et `Code 25.remotemap.bak` pour pouvoir revenir en arrière.
+
+3. **Copiez le codec Lua** (`code25/Code25.lua`) dans le dossier des codecs Lua Remote, sous un dossier fabricant `M-Audio` :
+
+   - **Windows** : `%APPDATA%\Propellerhead Software\Remote\Codecs\Lua Codecs\M-Audio\`
+   - **macOS** : `~/Library/Application Support/Propellerhead Software/Remote/Codecs/Lua Codecs/M-Audio/`
+
+4. **Copiez le fichier de mapping** (`code25/Code 25.remotemap`, avec l'espace) dans le dossier des maps Remote, là aussi sous `M-Audio` :
+
+   - **Windows** : `%APPDATA%\Propellerhead Software\Remote\Maps\M-Audio\`
+   - **macOS** : `~/Library/Application Support/Propellerhead Software/Remote/Maps/M-Audio/`
+
+5. **Relancez Reason**, puis ouvrez **Préférences → Surfaces de contrôle et claviers**.
+
+6. **Ajoutez le M-Audio Code 25** : cliquez sur « Ajouter » et choisissez le modèle M-Audio Code 25 dans la liste des fabricants, ou laissez Reason le détecter automatiquement. Vérifiez que les ports MIDI d'entrée et de sortie pointent bien vers le Code, et que le port de sortie des LED (`LED_OUTPUT_PORT`, 2 par défaut dans le mapping) correspond à votre branchement.
+
+7. **Vérifiez le mapping** : créez un périphérique documenté sur ce site — par exemple [Europa](/code-pro/extensions/europa/) ou [Kong Drum Designer](/code-pro/extensions/kong-drum-designer/) — sélectionnez-le dans le rack et bougez un fader : le paramètre correspondant doit réagir, et les boutons doivent renvoyer leur retour LED comme décrit dans la fiche de l'extension.
+
+</Steps>
+
+<Aside type="tip" title="Le mapping suit le périphérique sélectionné">
+  Les correspondances décrites sur ce site s'appliquent au périphérique actuellement sélectionné dans le rack. Si les contrôles semblent piloter « le mauvais » instrument, vérifiez d'abord quel périphérique est sélectionné avant de soupçonner l'installation.
+</Aside>
+
+## En cas de problème
+
+- **Le M-Audio Code n'apparaît pas dans la liste des surfaces** : vérifiez que les fichiers du codec sont bien dans `Codecs\Lua Codecs\M-Audio\` (et non directement dans `Codecs\`), puis redémarrez Reason.
+- **La surface est reconnue mais aucun contrôle ne réagit** : vérifiez que `Code 25.remotemap` est dans `Maps\M-Audio\` et que les ports MIDI d'entrée/sortie de la surface pointent vers le Code.
+- **Les contrôles réagissent mais les LED ne suivent pas** : vérifiez `LED_OUTPUT_PORT` (2 par défaut) par rapport au port de sortie réellement branché.
+- **Certains contrôles réagissent, d'autres non** : comparez avec la fiche de l'extension concernée sur ce site — toutes les familles de contrôles ne sont pas forcément mappées pour chaque périphérique. Pensez aussi aux modes et pages accessibles via les boutons 17–20 du Code.
+- **Après une mise à jour des fichiers de mapping** : fermez Reason, remplacez les fichiers, relancez Reason. Aucune réinstallation de la surface n'est nécessaire tant que le modèle de codec ne change pas.
+
+## Et ensuite ?
+
+Une fois le mapping actif, parcourez les [fiches d'extensions](/code-pro/extensions/introduction/) : chacune détaille, famille de contrôles par famille de contrôles, ce que pilote votre Code sur le périphérique — faders, encodeurs, boutons et retour LED, pavé XY.
