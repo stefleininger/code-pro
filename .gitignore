@@ -1,0 +1,15 @@
+# Dépendances
+node_modules/
+
+# Fichiers générés par Astro
+.astro/
+dist/
+
+# Variables d'environnement
+.env
+.env.*
+!.env.example
+
+# Divers
+.DS_Store
+*.log
