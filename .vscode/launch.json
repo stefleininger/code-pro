@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Ouvrir le site local (Astro dev)",
+      "url": "http://localhost:4321/code-pro/",
+      "webRoot": "${workspaceFolder}",
+      "preLaunchTask": "Astro: serveur de d\u00e9veloppement"
+    }
+  ]
+}
