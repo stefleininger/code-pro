@@ -70,7 +70,7 @@ export default defineConfig({
 							link: 'https://github.com/stefleininger/M-Audio-CODE-Pro-For-Reason-Studio',
 						},
 						{
-							label: 'Signaler une erreur',
+							label: 'Signaler une amélioration ouune erreur',
 							link: 'https://github.com/stefleininger/code-pro/issues/new',
 						},
 					],
