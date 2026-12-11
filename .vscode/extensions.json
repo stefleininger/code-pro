@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "astro-build.astro-vscode",
+    "unifiedjs.vscode-mdx",
+    "GitHub.vscode-pull-request-github",
+    "EditorConfig.EditorConfig"
+  ]
+}

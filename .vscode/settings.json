@@ -1,0 +1,26 @@
+{
+  "editor.tabSize": 2,
+  "editor.detectIndentation": false,
+  "files.associations": {
+    "*.mdx": "mdx"
+  },
+  "[astro]": {
+    "editor.defaultFormatter": "astro-build.astro-vscode"
+  },
+  "[mdx]": {
+    "editor.wordWrap": "on",
+    "editor.quickSuggestions": {
+      "comments": "off",
+      "strings": "off",
+      "other": "off"
+    }
+  },
+  "[markdown]": {
+    "editor.wordWrap": "on"
+  },
+  "emmet.includeLanguages": {
+    "mdx": "html"
+  },
+  "git.autofetch": true,
+  "git.confirmSync": false
+}
