@@ -1,0 +1,30 @@
+Scope	Propellerhead Software	se.propellerheads.ElectricGuitaristPopC
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+Map	Back Button		Select Previous Patch		
+Map	Forward Button		Select Next Patch		
+Map	Fader 1		Volume		
+Map	Fader 2		Grit		
+Map	Fader 3		Delay
+Map	Fader 4		Chorus
+Map	Fader 5		Reverb
+Map	Knob 1		Amp
+Map	Knob 2		Crunch
+Map	Knob 3		Swing
+Map	Knob 4		Feel
+Map	Knob 5		Style
+Map	Knob 6		Guitar
+Map	Knob 7		Delay Rate
+Map	Button 1		Drop D
+Map	Button 2		Latch
+Map	Button 3		Doubling
+Map	Button 4		Key
+
+//Map	_control_	Phrase
+//Map	_control_	Mod Wheel
+//Map	_control_	Expression
+//Map	_control_	Sustain Pedal
+//Map	_control_	Aftertouch
+//Map	_control_	Pitch Bend
+//Map	_control_	Device Name
+//Map	_control_	Patch Name
+//Map	_control_	Select Patch Delta

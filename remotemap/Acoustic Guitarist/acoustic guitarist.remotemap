@@ -1,0 +1,17 @@
+Scope	Propellerhead Software	se.propellerheads.AcousticGuitarist
+Map	Back Button		Select Previous Patch		
+Map	Forward Button		Select Next Patch		
+Map	Fader 1		Volume		
+Map	Fader 2		Position		
+Map	Fader 3		Swing		
+Map	Fader 4		Feel		
+Map	Fader 5		Shimmer		
+Map	Knob 1		Character		
+Map	Knob 2		Style		
+Map	Knob 3		Attack		
+Map	Knob 4		Key		
+Map	Button 1		Type		
+Map	Button 2		Fret Noise		
+Map	Button 3		Low Tune		
+Map	Button 4		Latch		
+Map	Button 5		Doubling	

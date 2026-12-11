@@ -1,0 +1,134 @@
+---
+title: Kong Drum Designer
+description: Mapping complet des contrôles M-Audio Code pour Kong Drum Designer dans Reason Studio.
+sidebar:
+  badge:
+    text: Percussions
+    variant: note
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import kongImg from '../../../assets/extensions/kong-drum-designer.webp';
+
+- **Scope Reason :** `Propellerheads` / `Kong Drum Designer`
+- **Type :** Boîte à rythmes / Synthétiseur de percussions 16 pads (Drum Modules, Bus FX, Master FX)
+- **Contrôles actifs mappés :** 19 <span class="ctrl-fader">Faders</span>, 16 <span class="ctrl-knob">Knobs</span> (encodeurs), 16 <span class="ctrl-button">Buttons</span>, <span class="ctrl-xy">Macro X / Macro Y</span>, navigation patch (`Back` / `Forward`), molettes  et 16 déclencheurs de lecture (`Pad 1–16 Hit Indication`)
+
+<img
+  src={kongImg.src}
+  alt="Interface de Kong Drum Designer dans Reason Studio avec ses 16 pads, modules de batterie et effets"
+/>
+
+:::tip[Retour d'état LED (`Code25.lua`)]
+Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 16</span> bénéficient d'un retour d'état lumineux reflétant l'état **Mute** de chacun des 16 pads dans Reason et les signaux `Pad 1 Hit Indication` à `Pad 16 Hit Indication` (`Drum 1–16 is playing`) permettent de synchroniser les retours visuels et d'état avec Reason.
+
+Pad non actif = Blanc\
+Pad activé dans Redrum = Orange
+:::
+
+## Correspondance des contrôles actifs
+
+<Tabs>
+  <TabItem label="Faders (1–19)">
+| Contrôle Code                            | Paramètre Kong  | Groupe / Usage                    |
+| :--------------------------------------- | :-------------- | :-------------------------------- |
+| <span class="ctrl-fader">Fader 1</span>  | `Drum 1 Level`  | Pad 1 — Niveau                    |
+| <span class="ctrl-fader">Fader 2</span>  | `Drum 2 Level`  | Pad 2 — Niveau                    |
+| <span class="ctrl-fader">Fader 3</span>  | `Drum 3 Level`  | Pad 3 — Niveau                    |
+| <span class="ctrl-fader">Fader 4</span>  | `Drum 4 Level`  | Pad 4 — Niveau                    |
+| <span class="ctrl-fader">Fader 5</span>  | `Drum 5 Level`  | Pad 5 — Niveau                    |
+| <span class="ctrl-fader">Fader 6</span>  | `Drum 6 Level`  | Pad 6 — Niveau                    |
+| <span class="ctrl-fader">Fader 7</span>  | `Drum 7 Level`  | Pad 7 — Niveau                    |
+| <span class="ctrl-fader">Fader 8</span>  | `Drum 8 Level`  | Pad 8 — Niveau                    |
+| <span class="ctrl-fader">Fader 9</span>  | `Drum 9 Level`  | Pad 9 — Niveau                    |
+| <span class="ctrl-fader">Fader 10</span> | `Drum 10 Level` | Pad 10 — Niveau                   |
+| <span class="ctrl-fader">Fader 11</span> | `Drum 11 Level` | Pad 11 — Niveau                   |
+| <span class="ctrl-fader">Fader 12</span> | `Drum 12 Level` | Pad 12 — Niveau                   |
+| <span class="ctrl-fader">Fader 13</span> | `Drum 13 Level` | Pad 13 — Niveau                   |
+| <span class="ctrl-fader">Fader 14</span> | `Drum 14 Level` | Pad 14 — Niveau                   |
+| <span class="ctrl-fader">Fader 15</span> | `Drum 15 Level` | Pad 15 — Niveau                   |
+| <span class="ctrl-fader">Fader 16</span> | `Drum 16 Level` | Pad 16 — Niveau                   |
+| <span class="ctrl-fader">Fader 17</span> | `Master Level`  | Général — Niveau de sortie Master |
+| <span class="ctrl-fader">Fader 18</span> | `Master FX P1`  | Effet Master — Paramètre 1        |
+| <span class="ctrl-fader">Fader 19</span> | `Master FX P2`  | Effet Master — Paramètre 2        |
+  </TabItem>
+
+  <TabItem label="Knobs / Encodeurs (1–16)">
+| Contrôle Code                          | Paramètre Kong         | Groupe / Usage                    |
+| :------------------------------------- | :--------------------- | :-------------------------------- |
+| <span class="ctrl-knob">Knob 1</span>  | `Drum 1 Pitch Offset`  | Pad 1 — Accordage (Pitch Offset)  |
+| <span class="ctrl-knob">Knob 2</span>  | `Drum 2 Pitch Offset`  | Pad 2 — Accordage (Pitch Offset)  |
+| <span class="ctrl-knob">Knob 3</span>  | `Drum 3 Pitch Offset`  | Pad 3 — Accordage (Pitch Offset)  |
+| <span class="ctrl-knob">Knob 4</span>  | `Drum 4 Pitch Offset`  | Pad 4 — Accordage (Pitch Offset)  |
+| <span class="ctrl-knob">Knob 5</span>  | `Drum 5 Pitch Offset`  | Pad 5 — Accordage (Pitch Offset)  |
+| <span class="ctrl-knob">Knob 6</span>  | `Drum 6 Pitch Offset`  | Pad 6 — Accordage (Pitch Offset)  |
+| <span class="ctrl-knob">Knob 7</span>  | `Drum 7 Pitch Offset`  | Pad 7 — Accordage (Pitch Offset)  |
+| <span class="ctrl-knob">Knob 8</span>  | `Drum 8 Pitch Offset`  | Pad 8 — Accordage (Pitch Offset)  |
+| <span class="ctrl-knob">Knob 9</span>  | `Drum 9 Pitch Offset`  | Pad 9 — Accordage (Pitch Offset)  |
+| <span class="ctrl-knob">Knob 10</span> | `Drum 10 Pitch Offset` | Pad 10 — Accordage (Pitch Offset) |
+| <span class="ctrl-knob">Knob 11</span> | `Drum 11 Pitch Offset` | Pad 11 — Accordage (Pitch Offset) |
+| <span class="ctrl-knob">Knob 12</span> | `Drum 12 Pitch Offset` | Pad 12 — Accordage (Pitch Offset) |
+| <span class="ctrl-knob">Knob 13</span> | `Drum 13 Pitch Offset` | Pad 13 — Accordage (Pitch Offset) |
+| <span class="ctrl-knob">Knob 14</span> | `Drum 14 Pitch Offset` | Pad 14 — Accordage (Pitch Offset) |
+| <span class="ctrl-knob">Knob 15</span> | `Drum 15 Pitch Offset` | Pad 15 — Accordage (Pitch Offset) |
+| <span class="ctrl-knob">Knob 16</span> | `Drum 16 Pitch Offset` | Pad 16 — Accordage (Pitch Offset) |
+  </TabItem>
+
+  <TabItem label="Buttons (1–16)">
+| Bouton Code                                | Paramètre Kong | Fonction                |
+| :----------------------------------------- | :------------- | :---------------------- |
+| <span class="ctrl-button">Button 1</span>  | `Pad 1 Mute`   | Couper / activer Pad 1  |
+| <span class="ctrl-button">Button 2</span>  | `Pad 2 Mute`   | Couper / activer Pad 2  |
+| <span class="ctrl-button">Button 3</span>  | `Pad 3 Mute`   | Couper / activer Pad 3  |
+| <span class="ctrl-button">Button 4</span>  | `Pad 4 Mute`   | Couper / activer Pad 4  |
+| <span class="ctrl-button">Button 5</span>  | `Pad 5 Mute`   | Couper / activer Pad 5  |
+| <span class="ctrl-button">Button 6</span>  | `Pad 6 Mute`   | Couper / activer Pad 6  |
+| <span class="ctrl-button">Button 7</span>  | `Pad 7 Mute`   | Couper / activer Pad 7  |
+| <span class="ctrl-button">Button 8</span>  | `Pad 8 Mute`   | Couper / activer Pad 8  |
+| <span class="ctrl-button">Button 9</span>  | `Pad 9 Mute`   | Couper / activer Pad 9  |
+| <span class="ctrl-button">Button 10</span> | `Pad 10 Mute`  | Couper / activer Pad 10 |
+| <span class="ctrl-button">Button 11</span> | `Pad 11 Mute`  | Couper / activer Pad 11 |
+| <span class="ctrl-button">Button 12</span> | `Pad 12 Mute`  | Couper / activer Pad 12 |
+| <span class="ctrl-button">Button 13</span> | `Pad 13 Mute`  | Couper / activer Pad 13 |
+| <span class="ctrl-button">Button 14</span> | `Pad 14 Mute`  | Couper / activer Pad 14 |
+| <span class="ctrl-button">Button 15</span> | `Pad 15 Mute`  | Couper / activer Pad 15 |
+| <span class="ctrl-button">Button 16</span> | `Pad 16 Mute`  | Couper / activer Pad 16 |
+  </TabItem>
+
+  <TabItem label="Macro XY, Navigation & Molettes">
+| Contrôle Code                        | Paramètre Kong          | Comportement                    |
+| :----------------------------------- | :---------------------- | :------------------------------ |
+| <span class="ctrl-xy">Macro X</span> | `Bus FX P1`             | Paramètre 1 du Bus FX (axe X)   |
+| <span class="ctrl-xy">Macro Y</span> | `Bus FX P2`             | Paramètre 2 du Bus FX (axe Y)   |
+| **Back Button**                      | `Select Previous Patch` | Kit / patch précédent           |
+| **Forward Button**                   | `Select Next Patch`     | Kit / patch suivant             |
+| **Pitch Bend**                       | `Pitch Bend`            | Molette Pitch                   |
+| **Modulation**                       | `Mod Wheel`             | Molette de modulation           |
+| **Pad 1 Hit Indication**             | `Pad 1 Hit Indication`  | Lecture / Déclenchement Drum 1  |
+| **Pad 2 Hit Indication**             | `Pad 2  Hit Indication` | Lecture / Déclenchement Drum 2  |
+| **Pad 3 Hit Indication**             | `Pad 3 Hit Indication`  | Lecture / Déclenchement Drum 3  |
+| **Pad 4 Hit Indication**             | `Pad 4 Hit Indication`  | Lecture / Déclenchement Drum 4  |
+| **Pad 5 Hit Indication**             | `Pad 5 Hit Indication`  | Lecture / Déclenchement Drum 5  |
+| **Pad 6 Hit Indication**             | `Pad 6 Hit Indication`  | Lecture / Déclenchement Drum 6  |
+| **Pad 7 Hit Indication**             | `Pad 7 Hit Indication`  | Lecture / Déclenchement Drum 7  |
+| **Pad 8 Hit Indication**             | `Pad 8 Hit Indication`  | Lecture / Déclenchement Drum 8  |
+| **Pad 9 Hit Indication**             | `Pad 9 Hit Indication`  | Lecture / Déclenchement Drum 9  |
+| **Pad 10 Hit Indication**            | `Pad 10 Hit Indication` | Lecture / Déclenchement Drum 10 |
+| **Pad 11 Hit Indication**            | `Pad 11 Hit Indication` | Lecture / Déclenchement Drum 11 |
+| **Pad 12 Hit Indication**            | `Pad 12 Hit Indication` | Lecture / Déclenchement Drum 12 |
+| **Pad 13 Hit Indication**            | `Pad 13 Hit Indication` | Lecture / Déclenchement Drum 13 |
+| **Pad 14 Hit Indication**            | `Pad 14 Hit Indication` | Lecture / Déclenchement Drum 14 |
+| **Pad 15 Hit Indication**            | `Pad 15 Hit Indication` | Lecture / Déclenchement Drum 15 |
+| **Pad 16 Hit Indication**            | `Pad 16 Hit Indication` | Lecture / Déclenchement Drum 16  |
+  </TabItem>
+</Tabs>
+
+## Paramètres disponibles non actifs
+
+Les paramètres suivants figurent en commentaire (`//Map`) dans ton fichier pour **Kong Drum Designer** :
+
+- **Réglages par canal (`Drum 1` à `Drum 16`) :** `Drum 1–16 Decay Offset`, `Drum 1–16 Pan`, `Drum 1–16 Tone`, `Drum 1–16 Bus FX Send`, `Drum 1–16 Aux 1 Send`, `Drum 1–16 Aux 2 Send`, `Pad 1–16 Solo`, `Pad 1–16 Hit Indication`, `Set all Mutes and Solos to Off`.
+- **Modules Drum (`DM` — Drum 1 à 16) :** `Drum 1–16 DM On`, `Drum 1–16 DM Level`, `Drum 1–16 DM Pitch`, `Drum 1–16 DM Decay`, `Drum 1–16 DM Variable`, `DrumPad=D1` à `DrumPad=D16`, `DrumPad=DMaster`.
+- **Effets par canal (`FX1` & `FX2` — Drum 1 à 16) :** `Drum 1–16 FX1 On`, `Drum 1–16 FX1 P1`, `Drum 1–16 FX1 P2`, `Drum 1–16 FX2 On`, `Drum 1–16 FX2 P1`, `Drum 1–16 FX2 P2`, `Drum 1 Tone/Drum 1 FX1 P2`.
+- **Bus FX, Master & échantillonnage :** `Bus FX On`, `Master FX On`, `Level Bus FX to Master FX`, `Quick Sample`, `Sample Loading Progress`, `Note On Indicator`, `Select Patch Delta`, `Device Name`, `Patch Name`, `C-1`, `C#-1`, `F0`.
+- **Banques, variations & navigation interne :** `Drums=1-4` à `13-16`, `Drums=1-8`, `Drums=9-16`, `Drums=D1-8`, `Drums=D9-16`, `Drums=Drum1-6`, `Drum 7-12`, `Drum 13-16`, `Pads=1-8`, `Pads=9-16`, `Bank=Chan1-8`, `Bank=Chan9-16`, `Layers=Mixer`, `Layers=Drums`, `ControlSet=Main` / `D1-4`..`D13-16` / `D1-4 Aux`..`D13-16 Aux`, `Parameters=BSends+Decay+Mute` / `FX2+Solo` / `Levels+Pitch+Play`, `Variation=Pitch` / `Levels`, `Knobs=Pan` / `Pitch` / `Decay` / `Bus FX`, `Rotaries=Pitch` / `Decay` / `Pan` / `BusFXSend` / `Tone` / `MasterFX` / `Mix` / `Sound` / `FX` / `Select1`..`Select16`, `Mixer_vars=Pan` / `Level` / `Sends` / `Send 1` / `Send 2` / `Bus FX`, `Send_vars=Send 1` / `Send 2` / `Bus FX`, `Drum_vars=Drum 1`..`Drum 16`, `1–8 Rec Bank 1`, `1–8 Rec Bank 2`, `Display=DeviceName` / `ParaName`, `Flip=Flipped` / `Normal` / `Flip On` / `Flip Off`, `Shift=ShiftDown` / `ShiftUp`, `ShiftState=ShiftON` / `ShiftOFF`, `Active=On` / `Off`, `Blue/Green/White/RedClickState`, `Keyboard Shortcut Variations=...`.

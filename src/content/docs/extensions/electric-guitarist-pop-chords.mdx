@@ -1,0 +1,66 @@
+---
+title: Electric Guitarist — Pop Chords
+description: Mapping des contrôles M-Audio Code pour l'extension A-List Electric Guitarist Pop Chords dans Reason Studio.
+sidebar:
+  badge:
+    text: Instrument
+    variant: note
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import { Image } from 'astro:assets';
+import popChordsImg from '../../../assets/extensions/electric-guitarist-pop-chords.webp';
+
+- **Scope Reason :** `Propellerhead Software` / `se.propellerheads.ElectricGuitaristPopC`
+- **Type :** Instrument / Guitare électrique rythmique (accords pop, patterns et effets)
+- **Contrôles actifs mappés :** 5 <span class="ctrl-fader">Faders</span>, 7 <span class="ctrl-knob">Knobs</span> (encodeurs), 4 <span class="ctrl-button">Buttons</span> et navigation patch (`Back` / `Forward`)
+
+<Image src={popChordsImg} alt="Interface de l'instrument A-List Electric Guitarist Pop Chords dans Reason Studio avec ses réglages de guitare, d'ampli et de jeu rythmique" width={754} format="webp" loading="lazy" class="fiche-img" />
+
+:::tip[Retour d'état LED (`Code25.lua`)]
+Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 4</span> bénéficient d'un retour d'état lumineux géré par `Code25.lua` selon l'état des paramètres dans Reason.
+:::
+
+## Correspondance des contrôles actifs
+
+<Tabs>
+  <TabItem label="Faders (1–5)">
+| Contrôle Code 25                        | Paramètre Pop Chords | Usage                      |
+| :-------------------------------------- | :------------------- | :------------------------- |
+| <span class="ctrl-fader">Fader 1</span> | `Volume`             | Niveau de sortie           |
+| <span class="ctrl-fader">Fader 2</span> | `Grit`               | Dosage de grain / saturation |
+| <span class="ctrl-fader">Fader 3</span> | `Delay`              | Dosage de l'écho           |
+| <span class="ctrl-fader">Fader 4</span> | `Chorus`             | Dosage du chorus           |
+| <span class="ctrl-fader">Fader 5</span> | `Reverb`             | Dosage de la réverbération |
+  </TabItem>
+
+  <TabItem label="Knobs / Encodeurs (1–7)">
+| Contrôle Code 25                      | Paramètre Pop Chords | Usage                      |
+| :------------------------------------ | :------------------- | :------------------------- |
+| <span class="ctrl-knob">Knob 1</span> | `Amp`                | Modèle d'ampli             |
+| <span class="ctrl-knob">Knob 2</span> | `Crunch`             | Gain / crunch de l'ampli   |
+| <span class="ctrl-knob">Knob 3</span> | `Swing`              | Balance / swing rythmique  |
+| <span class="ctrl-knob">Knob 4</span> | `Feel`               | Sensation / nuance de jeu  |
+| <span class="ctrl-knob">Knob 5</span> | `Style`              | Style de jeu / pattern     |
+| <span class="ctrl-knob">Knob 6</span> | `Guitar`             | Modèle de guitare          |
+| <span class="ctrl-knob">Knob 7</span> | `Delay Rate`         | Vitesse de l'écho          |
+  </TabItem>
+
+  <TabItem label="Buttons & Navigation">
+| Contrôle Code 25                                | Paramètre Pop Chords    | Fonction                          |
+| :---------------------------------------------- | :---------------------- | :-------------------------------- |
+| <span class="ctrl-button">Button 1</span>       | `Drop D`                | Accordage Drop D                  |
+| <span class="ctrl-button">Button 2</span>       | `Latch`                 | Maintien / verrouillage (`Latch`) |
+| <span class="ctrl-button">Button 3</span>       | `Doubling`              | Doublage                          |
+| <span class="ctrl-button">Button 4</span>       | `Key`                   | Tonalité / gamme                  |
+| **Back Button**    | `Select Previous Patch` | Patch précédent                   |
+| **Forward Button** | `Select Next Patch`     | Patch suivant                     |
+  </TabItem>
+</Tabs>
+
+## Paramètres disponibles non actifs (`//Map`)
+
+Les paramètres suivants figurent en commentaire (`//Map`) dans le fichier `Code 25.remotemap` pour **Electric Guitarist — Pop Chords** :
+
+- **Jeu :** `Phrase`, `Mod Wheel`, `Expression`, `Sustain Pedal`, `Aftertouch`, `Pitch Bend`.
+- **Affichage & navigation :** `Device Name`, `Patch Name`, `Select Patch Delta`.

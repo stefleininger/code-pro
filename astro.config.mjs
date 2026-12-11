@@ -58,7 +58,10 @@ export default defineConfig({
 						},
 						{
 							label: 'Instruments',
-							items: [{ slug: 'extensions/acoustic-guitarist' }],
+							items: [{ slug: 'extensions/acoustic-guitarist' },
+								 	{ slug: 'extensions/electric-guitarist-pop-chords' },
+									{ slug: 'extensions/electric-guitarist-power-chords' },
+							],
 						},
 					],
 				},
@@ -70,7 +73,7 @@ export default defineConfig({
 							link: 'https://github.com/stefleininger/M-Audio-CODE-Pro-For-Reason-Studio',
 						},
 						{
-							label: 'Signaler une amélioration ouune erreur',
+							label: 'Signaler une amélioration ou une erreur',
 							link: 'https://github.com/stefleininger/code-pro/issues/new',
 						},
 					],
