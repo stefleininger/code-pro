@@ -1,0 +1,113 @@
+---
+title: Malström
+description: Mapping des contrôles M-Audio Code 25 pour le synthétiseur graintable Malström dans Reason Studio.
+sidebar:
+  badge:
+    text: Synthétiseur
+    variant: note
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import { Image } from 'astro:assets';
+import malstromImg from '../../../assets/extensions/malstrom-graintable-synthesizer.webp';
+
+- **Scope Reason :** `Propellerheads` / `Malstrom Graintable Synthesizer`
+- **Type :** Synthétiseur graintable (2 oscillateurs à tables de grains, 2 filtres, shaper, 2 modulateurs)
+- **Contrôles actifs mappés :** 20 <span class="ctrl-fader">Faders</span>, 16 <span class="ctrl-knob">Knobs</span> (encodeurs), 15 <span class="ctrl-button">Buttons</span>, <span class="ctrl-xy">Macro X / Macro Y</span>, navigation patch (`Back` / `Forward`) et molettes
+
+<Image src={malstromImg} alt="Interface du synthétiseur Malström dans Reason Studio montrant les oscillateurs graintables, filtres, shaper et modulateurs" width={1200} format="webp" loading="lazy" class="fiche-img" />
+
+:::tip[Retour d'état LED (`Code25.lua`)]
+Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 16</span> bénéficient d'un retour d'état lumineux géré par `Code25.lua`.
+:::
+
+## Correspondance des contrôles actifs
+
+<Tabs>
+  <TabItem label="Faders (1–20)">
+| Contrôle Code 25                         | Paramètre Malström     | Groupe / Usage                        |
+| :--------------------------------------- | :--------------------- | :------------------------------------ |
+| <span class="ctrl-fader">Fader 1</span>  | `Master Level`         | Niveau de sortie                      |
+| <span class="ctrl-fader">Fader 2</span>  | `Oscillator A Gain`    | Oscillateur A — Gain                  |
+| <span class="ctrl-fader">Fader 3</span>  | `Oscillator B Gain`    | Oscillateur B — Gain                  |
+| <span class="ctrl-fader">Fader 4</span>  | `Oscillator A Index`   | Oscillateur A — Index                 |
+| <span class="ctrl-fader">Fader 5</span>  | `Oscillator B Index`   | Oscillateur B — Index                 |
+| <span class="ctrl-fader">Fader 6</span>  | `Oscillator A Attack`  | Enveloppe oscillateur A — Attaque     |
+| <span class="ctrl-fader">Fader 7</span>  | `Oscillator A Decay`   | Enveloppe oscillateur A — Déclin      |
+| <span class="ctrl-fader">Fader 8</span>  | `Oscillator A Sustain` | Enveloppe oscillateur A — Maintien    |
+| <span class="ctrl-fader">Fader 9</span>  | `Oscillator A Release` | Enveloppe oscillateur A — Relâchement |
+| <span class="ctrl-fader">Fader 10</span> | `Oscillator A Motion`  | Oscillateur A — Motion                |
+| <span class="ctrl-fader">Fader 11</span> | `Oscillator B Attack`  | Enveloppe oscillateur B — Attaque     |
+| <span class="ctrl-fader">Fader 12</span> | `Oscillator B Decay`   | Enveloppe oscillateur B — Déclin      |
+| <span class="ctrl-fader">Fader 13</span> | `Oscillator B Sustain` | Enveloppe oscillateur B — Maintien    |
+| <span class="ctrl-fader">Fader 14</span> | `Oscillator B Release` | Enveloppe oscillateur B — Relâchement |
+| <span class="ctrl-fader">Fader 15</span> | `Oscillator B Motion`  | Oscillateur B — Motion                |
+| <span class="ctrl-fader">Fader 16</span> | `Filter Env Attack`    | Enveloppe de filtre — Attaque         |
+| <span class="ctrl-fader">Fader 17</span> | `Filter Env Decay`     | Enveloppe de filtre — Déclin          |
+| <span class="ctrl-fader">Fader 18</span> | `Filter Env Sustain`   | Enveloppe de filtre — Maintien        |
+| <span class="ctrl-fader">Fader 19</span> | `Filter Env Release`   | Enveloppe de filtre — Relâchement     |
+| <span class="ctrl-fader">Fader 20</span> | `Filter Env Amount`    | Enveloppe de filtre — Quantité        |
+  </TabItem>
+
+  <TabItem label="Knobs / Encodeurs (1–16)">
+| Contrôle Code 25                       | Paramètre Malström      | Groupe / Usage                    |
+| :------------------------------------- | :---------------------- | :-------------------------------- |
+| <span class="ctrl-knob">Knob 1</span>  | `Filter B Freq`         | Filtre B — Fréquence              |
+| <span class="ctrl-knob">Knob 2</span>  | `Filter B Resonance`    | Filtre B — Résonance              |
+| <span class="ctrl-knob">Knob 3</span>  | `Oscillator A Octave`   | Oscillateur A — Octave            |
+| <span class="ctrl-knob">Knob 4</span>  | `Oscillator B Octave`   | Oscillateur B — Octave            |
+| <span class="ctrl-knob">Knob 5</span>  | `Modulator A Rate`      | Modulateur A — Vitesse            |
+| <span class="ctrl-knob">Knob 6</span>  | `Modulator A To Pitch`  | Modulateur A → Hauteur            |
+| <span class="ctrl-knob">Knob 7</span>  | `Modulator A To Index`  | Modulateur A → Index              |
+| <span class="ctrl-knob">Knob 8</span>  | `Modulator A To Shift`  | Modulateur A → Shift              |
+| <span class="ctrl-knob">Knob 9</span>  | `Modulator B Rate`      | Modulateur B — Vitesse            |
+| <span class="ctrl-knob">Knob 10</span> | `Modulator B To Motion` | Modulateur B → Motion             |
+| <span class="ctrl-knob">Knob 11</span> | `Modulator B To Level`  | Modulateur B → Niveau             |
+| <span class="ctrl-knob">Knob 12</span> | `Modulator B To Filter` | Modulateur B → Filtre             |
+| <span class="ctrl-knob">Knob 13</span> | `Oscillator A Semi`     | Oscillateur A — Demi-tons         |
+| <span class="ctrl-knob">Knob 14</span> | `Oscillator A Cent`     | Oscillateur A — Accordage fin     |
+| <span class="ctrl-knob">Knob 15</span> | `Oscillator B Semi`     | Oscillateur B — Demi-tons         |
+| <span class="ctrl-knob">Knob 16</span> | `Oscillator B Cent`     | Oscillateur B — Accordage fin     |
+  </TabItem>
+
+  <TabItem label="Buttons (1–15)">
+| Contrôle Code 25                         | Paramètre Malström      | Fonction                          |
+| :--------------------------------------- | :---------------------- | :-------------------------------- |
+| <span class="ctrl-button">Button 1</span>  | `Filter A On/Off`       | Filtre A — Activation             |
+| <span class="ctrl-button">Button 2</span>  | `Filter B On/Off`       | Filtre B — Activation             |
+| <span class="ctrl-button">Button 3</span>  | `Shaper On/Off`         | Shaper — Activation               |
+| <span class="ctrl-button">Button 4</span>  | `Filter A Env`          | Filtre A — Enveloppe              |
+| <span class="ctrl-button">Button 5</span>  | `Filter A KBD Track`    | Filtre A — Suivi du clavier       |
+| <span class="ctrl-button">Button 6</span>  | `Modulator A On/Off`    | Modulateur A — Activation         |
+| <span class="ctrl-button">Button 7</span>  | `Modulator B On/Off`    | Modulateur B — Activation         |
+| <span class="ctrl-button">Button 8</span>  | `Oscillator A On/Off`   | Oscillateur A — Activation        |
+| <span class="ctrl-button">Button 9</span>  | `Oscillator B On/Off`   | Oscillateur B — Activation        |
+| <span class="ctrl-button">Button 10</span> | `Filter Env Invert`     | Enveloppe de filtre — Inversion   |
+| <span class="ctrl-button">Button 11</span> | `Filter A Mode`         | Filtre A — Mode                   |
+| <span class="ctrl-button">Button 12</span> | `Shaper Mode`           | Shaper — Mode                     |
+| <span class="ctrl-button">Button 13</span> | `Filter B Mode`         | Filtre B — Mode                   |
+| <span class="ctrl-button">Button 14</span> | `Filter B Env`          | Filtre B — Enveloppe              |
+| <span class="ctrl-button">Button 15</span> | `Filter B KBD Track`    | Filtre B — Suivi du clavier       |
+  </TabItem>
+
+  <TabItem label="Macro XY, Navigation & Molettes">
+| Contrôle Code 25     | Paramètre Malström      | Comportement                 |
+| :------------------- | :---------------------- | :--------------------------- |
+| <span class="ctrl-xy">Macro X</span> | `Filter A Freq`         | Filtre A — Fréquence (axe X) |
+| <span class="ctrl-xy">Macro Y</span> | `Filter A Resonance`    | Filtre A — Résonance (axe Y) |
+| **Back Button**      | `Select Previous Patch` | Patch précédent              |
+| **Forward Button**   | `Select Next Patch`     | Patch suivant                |
+| **Pitch Bend**       | `Pitch Bend`            | Molette Pitch                |
+| **Modulation**       | `Mod Wheel`             | Molette de modulation        |
+  </TabItem>
+</Tabs>
+
+## Paramètres disponibles non actifs (`//Map`)
+
+Les paramètres suivants figurent en commentaire (`//Map`) dans le fichier `Code 25.remotemap` pour **Malström** :
+
+- **Oscillateurs & routage :** `Oscillator A Shift`, `Oscillator B Shift`, `Route Oscillator A To Shaper`, `Route Oscillator A To Filter B`, `Route Oscillator B To Filter B`, `Route Filter B To Shaper`, `Route Oscillator A to Shaper`, `Route Oscillator A to Filter B`, `Route Oscillator B to Filter B`, `Route Filter B to Shaper`.
+- **Modulateurs :** `Modulator A Curve`, `Modulator A Target`, `Modulator B Curve`, `Modulator B Target`, `Modulator A One Shot`, `Modulator A Sync`, `Modulator B One Shot`, `Modulator B Sync`, `Modulator B To Modulator A`, `Modulator B to Modulator A`, `Modulator A to Filter`, `Modulator B to Filter`, `Modulator A to Pitch`, `Modulator A to Index`, `Modulator A to Shift`, `Modulator B to Motion`, `Modulator B to Level`, `Modulator B rate`.
+- **Filtres, shaper & enveloppe :** `Filter A Kbd Track`, `Filter B Kbd Track`, `Filter A Frequency`, `Shaper Amount`, `Spread Amount`, `Spread`, `Amp Env Attack`, `Amp Env Decay`, `Amp Env Sustain`, `Amp Env Release`.
+- **Jeu & vélocité :** `Portamento`, `Legato On/Off`, `Polyphony`, `Pitch Bend Range`, `Velocity To Level A`, `Velocity To Level B`, `Velocity To Filter Env`, `Velocity To Attack`, `Velocity To Shift`, `Velocity Target`, `Velocity To Modulator`, `Velocity to Level A`, `Velocity to Attack`, `Velocity to Level B`, `Velocity to Shift`, `Velocity to Filter Env`, `Velocity to Modulator`, `Mod Wheel To Modulator`, `Mod Wheel To Filter`, `Mod Wheel To Shift`, `Mod Wheel To Index`, `Mod Wheel Target`, `Mod Wheel to Index`, `Mod Wheel to Shift`, `Mod Wheel to Filter`, `Mod Wheel to Modulator`, `C-1`, `C#-1`.
+- **Sections, variations & affichage :** `Section=Osc`, `Section=Filters`, `Variation=Filter`, `Variation=Osc/Mod A`, `Variation=Osc/Mod B`, `Variation=OscA`, `Variation=OscB`, `Variation=Osc`, `Variation=Mod`, `theMode=ModA`, `theMode=ModB`, `theMode=OscA`, `theMode=OscA2`, `theMode=OscB`, `theMode=OscB2`, `theMode=Shaper`, `theMode=FilterEnv`, `theMode=FilterA`, `theMode=FilterB`, `Layers=Osc`, `Layers=Filter`, `Layers=Mod`, `Layers=VelMod`, `Layers=Osc1`, `Layers=Osc2`, `Layers=Velocity`, `Layers=ModA`, `Layers=ModB`, `Layers=FilterEnv`, `Layers=Envs`, `Osc_vars=OscA`, `Osc_vars=Envs`, `Osc_vars=OscB`, `Filter_vars=FilterA`, `Filter_vars=FilterEnv`, `Filter_vars=FilterB`, `Mod_vars=ModB`, `Mod_vars=ModA`, `Keyboard Shortcut Variations` et ses variantes (`FilterMod`, `Env`, `Osc A`, `Osc B`, `v1`, `v2`, `v3`, `Oscs`, `Filters`, `Mods`, `OscEnv`, `Page 1` à `Page 4`, `Osc/Mod B`, `Osc/Mod A`, `Filter`), `Shift=ShiftDown`, `Shift=ShiftUp`, `Flip=Flip Off`, `Flip=Flip On`, `Flip=Flipped`, `Flip=Normal`, `Active=On`, `Active=Off`, `Display=DeviceName`, `Display=ParaName`, `ControlSet=Main`, `ControlSet=Osc A`, `ControlSet=Amp`, `ControlSet=Filter`, `ControlSet=LFO`, `ControlSet=Osc B`, `1 Rec Bank 1` à `8 Rec Bank 1`, `1 Bank 3` à `9 Bank 3`, `Note On Indicator`, `Device Name`, `Patch Name`, `Select Patch Delta`, `X`, `BlueClickState=BlueClickON`, `BlueClickState=BlueClickOFF`, `GreenClickState=GreenClickON`, `GreenClickState=GreenClickOFF`, `WhiteClickState=WhiteClickON`, `WhiteClickState=WhiteClickOFF`, `RedClickState=RedClickON`, `RedClickState=RedClickOFF`, `ShiftState=ShiftON`, `ShiftState=ShiftOFF`.
