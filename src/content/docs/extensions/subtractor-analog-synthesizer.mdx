@@ -1,0 +1,104 @@
+---
+title: Subtractor
+description: Mapping des contrôles M-Audio Code 25 pour le synthétiseur analogique Subtractor dans Reason Studio.
+sidebar:
+  badge:
+    text: Synthétiseur
+    variant: note
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import { Image } from 'astro:assets';
+import subtractorImg from '../../../assets/extensions/subtractor-analog-synthesizer.webp';
+
+- **Scope Reason :** `Propellerheads` / `SubTractor Analog Synthesizer`
+- **Type :** Synthétiseur analogique soustractif (2 oscillateurs, filtre, 3 enveloppes, 2 LFO)
+- **Contrôles actifs mappés :** 15 <span class="ctrl-fader">Faders</span>, 16 <span class="ctrl-knob">Knobs</span> (encodeurs), 10 <span class="ctrl-button">Buttons</span>, <span class="ctrl-xy">Macro X / Macro Y</span>, navigation patch (`Back` / `Forward`) et molettes
+
+<Image src={subtractorImg} alt="Interface du synthétiseur Subtractor dans Reason Studio montrant les oscillateurs, le filtre, les enveloppes et les LFO" width={1200} format="webp" loading="lazy" class="fiche-img" />
+
+:::tip[Retour d'état LED (`Code25.lua`)]
+Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 10</span> bénéficient d'un retour d'état lumineux géré par `Code25.lua` selon l'état des paramètres dans Reason.
+:::
+
+## Correspondance des contrôles actifs
+
+<Tabs>
+  <TabItem label="Faders (1–15)">
+| Contrôle Code 25                        | Paramètre Subtractor | Groupe / Usage                          |
+| :-------------------------------------- | :------------------- | :-------------------------------------- |
+| <span class="ctrl-fader">Fader 1</span> | `Master Level`       | Niveau de sortie                        |
+| <span class="ctrl-fader">Fader 2</span> | `Amp Env Attack`     | Enveloppe d'amplitude — Attaque         |
+| <span class="ctrl-fader">Fader 3</span> | `Amp Env Decay`      | Enveloppe d'amplitude — Déclin          |
+| <span class="ctrl-fader">Fader 4</span> | `Amp Env Sustain`    | Enveloppe d'amplitude — Maintien        |
+| <span class="ctrl-fader">Fader 5</span> | `Amp Env Release`    | Enveloppe d'amplitude — Relâchement     |
+| <span class="ctrl-fader">Fader 6</span> | `Filter Env Attack`  | Enveloppe de filtre — Attaque           |
+| <span class="ctrl-fader">Fader 7</span> | `Filter Env Decay`   | Enveloppe de filtre — Déclin            |
+| <span class="ctrl-fader">Fader 8</span> | `Filter Env Sustain` | Enveloppe de filtre — Maintien          |
+| <span class="ctrl-fader">Fader 9</span> | `Filter Env Release` | Enveloppe de filtre — Relâchement       |
+| <span class="ctrl-fader">Fader 10</span> | `Filter Env Amount` | Enveloppe de filtre — Dosage            |
+| <span class="ctrl-fader">Fader 11</span> | `Mod Env Attack`    | Enveloppe de modulation — Attaque       |
+| <span class="ctrl-fader">Fader 12</span> | `Mod Env Decay`     | Enveloppe de modulation — Déclin        |
+| <span class="ctrl-fader">Fader 13</span> | `Mod Env Sustain`   | Enveloppe de modulation — Maintien      |
+| <span class="ctrl-fader">Fader 14</span> | `Mod Env Release`   | Enveloppe de modulation — Relâchement   |
+| <span class="ctrl-fader">Fader 15</span> | `Mod Env Gain`      | Enveloppe de modulation — Gain          |
+  </TabItem>
+
+  <TabItem label="Knobs / Encodeurs (1–16)">
+| Contrôle Code 25                       | Paramètre Subtractor | Groupe / Usage                       |
+| :------------------------------------- | :------------------- | :----------------------------------- |
+| <span class="ctrl-knob">Knob 1</span>  | `Filter2 Freq`       | Filtre 2 — Fréquence                 |
+| <span class="ctrl-knob">Knob 2</span>  | `Filter2 Res`        | Filtre 2 — Résonance                 |
+| <span class="ctrl-knob">Knob 3</span>  | `Osc1 Phase Diff`    | Oscillateur 1 — Différence de phase  |
+| <span class="ctrl-knob">Knob 4</span>  | `Osc2 Phase Diff`    | Oscillateur 2 — Différence de phase  |
+| <span class="ctrl-knob">Knob 5</span>  | `LFO2 Rate`          | LFO 2 — Vitesse                      |
+| <span class="ctrl-knob">Knob 6</span>  | `LFO2 Amount`        | LFO 2 — Dosage                       |
+| <span class="ctrl-knob">Knob 7</span>  | `LFO2 Kbd Track`     | LFO 2 — Suivi du clavier             |
+| <span class="ctrl-knob">Knob 8</span>  | `LFO2 Delay`         | LFO 2 — Délai de démarrage           |
+| <span class="ctrl-knob">Knob 9</span>  | `Portamento`         | Jeu — Glissement / portamento        |
+| <span class="ctrl-knob">Knob 10</span> | `Noise Decay`        | Bruit — Déclin                       |
+| <span class="ctrl-knob">Knob 11</span> | `Noise Color`        | Bruit — Couleur                      |
+| <span class="ctrl-knob">Knob 12</span> | `Noise Level`        | Bruit — Niveau                       |
+| <span class="ctrl-knob">Knob 13</span> | `FM Amount`          | Modulation de fréquence — Dosage     |
+| <span class="ctrl-knob">Knob 14</span> | `Osc Mix`            | Mixage des oscillateurs              |
+| <span class="ctrl-knob">Knob 15</span> | `LFO1 Rate`          | LFO 1 — Vitesse                      |
+| <span class="ctrl-knob">Knob 16</span> | `LFO1 Amount`        | LFO 1 — Dosage                       |
+  </TabItem>
+
+  <TabItem label="Buttons (1–10)">
+| Contrôle Code 25                               | Paramètre Subtractor | Fonction                              |
+| :--------------------------------------------- | :------------------- | :------------------------------------ |
+| <span class="ctrl-button">Button 1</span>       | `Key Mode`           | Mode de jeu (poly / mono / legato)    |
+| <span class="ctrl-button">Button 2</span>       | `Osc1 Phase Mode`    | Oscillateur 1 — Mode de phase         |
+| <span class="ctrl-button">Button 3</span>       | `Osc2 Phase Mode`    | Oscillateur 2 — Mode de phase         |
+| <span class="ctrl-button">Button 4</span>       | `LFO1 Wave`          | LFO 1 — Forme d'onde                  |
+| <span class="ctrl-button">Button 5</span>       | `LFO1 Dest`          | LFO 1 — Destination                   |
+| <span class="ctrl-button">Button 6</span>       | `LFO2 Dest`          | LFO 2 — Destination                   |
+| <span class="ctrl-button">Button 7</span>       | `Mod Env Invert`     | Enveloppe de modulation — Inversion   |
+| <span class="ctrl-button">Button 8</span>       | `Mod Env Dest`       | Enveloppe de modulation — Destination |
+| <span class="ctrl-button">Button 9</span>       | `Filter Env Invert`  | Enveloppe de filtre — Inversion       |
+| <span class="ctrl-button">Button 10</span>      | `Filter Type`        | Type de filtre                        |
+  </TabItem>
+
+  <TabItem label="Macro XY, Navigation & Molettes">
+| Contrôle Code 25     | Paramètre Subtractor    | Comportement                                        |
+| :------------------- | :---------------------- | :-------------------------------------------------- |
+| <span class="ctrl-xy">Macro X</span> | `Filter Freq` | Fréquence de coupure du filtre (axe X)              |
+| <span class="ctrl-xy">Macro Y</span> | `Filter Res`  | Résonance du filtre (axe Y)                         |
+| **Back Button**      | `Select Previous Patch`     | Patch suivant *(assigné sur Back dans le remotemap)*      |
+| **Forward Button**   | `Select Next Patch` | Patch précédent *(assigné sur Forward dans le remotemap)* |
+| **Pitch Bend**       | `Pitch Bend`            | Molette Pitch                                       |
+| **Modulation**       | `Mod Wheel`             | Molette de modulation                               |
+  </TabItem>
+</Tabs>
+
+## Paramètres disponibles non actifs (`//Map`)
+
+Les paramètres suivants figurent en commentaire (`//Map`) dans le fichier `Code 25.remotemap` pour **Subtractor** :
+
+- **Oscillateurs :** `Osc1 Wave`, `Osc2 Wave`, `Osc1 Octave`, `Osc2 Octave`, `Osc1 Semitone`, `Osc2 Semitone`, `Osc1 Fine tune`, `Osc2 Fine Tune`, `Osc2 On/Off`, `Ring Mod`, `Osc1 Kbd Track`, `Osc2 Kbd Track`.
+- **Filtre :** `Filter Link Freq On/Off`, `Filter2 On/Off`, `Filter Kbd Track`, `Filter Env Vel Amount`, `Filter Decay Vel Amount`, `Filter 1 Frequency`, `Filter 1 Resonance`, `Filter 1 Env Amount`.
+- **LFO, modulation externe & molette :** `LFO Sync Enable`, `Ext Mod Select`, `Filter Freq Ext Mod`, `LFO1 Ext Mod`, `Amp Ext Mod`, `FM Ext Mod`, `Filter Freq Mod Wheel Amount`, `Filter Res Mod Wheel Amount`, `LFO1 Mod Wheel Amount`, `Phase Diff Mod Wheel Amount`, `FM Mod Wheel Amount`.
+- **Vélocité :** `Amp Vel Amount`, `Amp Attack Vel Amount`, `Mod Env Vel Amount`, `Phase Vel Amount`, `Mix Vel Amount`, `FM Vel Amount`, `Filter2 Freq Vel Amount`.
+- **Jeu & divers :** `Noise On/Off`, `Pitch Bend Range`, `Polyphony`, `Low Bandwidth On/Off`, `C-1`, `C#-1`.
+- **Variations, banques & affichage :** `Section=Osc`, `Section=Filters`, `Variation=Filter & Amp`, `Variation=Osc`, `Variation=Mod`, `Variation=Env`, `Variation=Filters`, `Variation=Osc & Mod`, `Variation=Filter`, `Variation=Amp & Osc`, `Layers=Osc`, `Layers=Filter`, `Layers=LFO`, `Layers=Envs`, `Layers=Osc1`, `Layers=Osc2`, `Layers=Velocity`, `Layers=LFO1`, `Layers=LFO2`, `Layers=Mod`, `Layers=Env`, `Osc_vars=Osc1`, `Osc_vars=Osc2`, `Filter_vars=Filter1`, `Filter_vars=Filter2`, `Filter_vars=Filter Env`, `Filter_vars=Filter`, `LFO_vars=LFO1`, `LFO_vars=LFO2`, `Env_vars=AmpEnv`, `Env_vars=ModEnv`, `ModeButton=Osc1`, `ModeButton=Osc2`, `ModeButton=Filter1`, `ModeButton=Filter2`, `ModeButton=Noise`, `ModeButton=ModEnv`, `ModeButton=LFO1`, `ModeButton=LFO2`, `ModeButton=FilterEnv`, `ModeButton=AmpEnv`, `Keyboard Shortcut Variations` (et ses variantes `FilterMod`, `Env`, `Osc`, `Filter`, `Amp & Osc`, `Timbre`, `Mod`, `v1`, `v2`, `v3`), `Shift=ShiftDown`, `Shift=ShiftUp`, `Flip=Flip Off`, `Flip=Flip On`, `Flip=Flipped`, `Flip=Normal`, `Active=On`, `Active=Off`, `Display=DeviceName`, `Display=ParaName`, `ControlSet=Main`, `ControlSet=Osc`, `ControlSet=Amp`, `ControlSet=Filter`, `ControlSet=LFO`, `1 Rec Bank 1` à `8 Rec Bank 1`, `BlueClickState=BlueClickON`, `BlueClickState=BlueClickOFF`, `GreenClickState=GreenClickON`, `GreenClickState=GreenClickOFF`, `WhiteClickState=WhiteClickON`, `WhiteClickState=WhiteClickOFF`, `RedClickState=RedClickON`, `RedClickState=RedClickOFF`, `ShiftState=ShiftON`, `ShiftState=ShiftOFF`, `Note On Indicator`, `Device Name`, `Patch Name`, `Select Patch Delta`, `X`, `3_2`, `6_1`, `6_2`, `7_1`, `7_2`.

@@ -1,0 +1,188 @@
+Scope	Propellerheads	SubTractor Analog Synthesizer			
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+Map	Pitch Bend		Pitch Bend		
+Map	Modulation		Mod Wheel		
+Map	Back Button		Select Previous Patch		
+Map	Forward Button		Select Next Patch		
+Map	Fader 1		Master Level
+Map	Fader 2		Amp Env Attack
+Map	Fader 3		Amp Env Decay
+Map	Fader 4		Amp Env Sustain
+Map	Fader 5		Amp Env Release
+Map	Fader 6		Filter Env Attack
+Map	Fader 7		Filter Env Decay
+Map	Fader 8		Filter Env Sustain
+Map	Fader 9		Filter Env Release
+Map	Fader 10		Filter Env Amount
+Map	Fader 11		Mod Env Attack
+Map	Fader 12		Mod Env Decay
+Map	Fader 13		Mod Env Sustain
+Map	Fader 14		Mod Env Release
+Map	Fader 15		Mod Env Gain
+Map	Knob 1		Filter2 Freq
+Map	Knob 2		Filter2 Res
+Map	Knob 3		Osc1 Phase Diff
+Map	Knob 4		Osc2 Phase Diff
+Map	Knob 5		LFO2 Rate
+Map	Knob 6		LFO2 Amount
+Map	Knob 7		LFO2 Kbd Track
+Map	Knob 8		LFO2 Delay
+Map	Knob 9		Portamento
+Map	Knob 10		Noise Decay
+Map	Knob 11		Noise Color
+Map	Knob 12		Noise Level
+Map	Knob 13		FM Amount
+Map	Knob 14		Osc Mix
+Map	Knob 15		LFO1 Rate
+Map	Knob 16		LFO1 Amount
+Map	Button 1		Key Mode
+Map	Button 2		Osc1 Phase Mode
+Map	Button 3		Osc2 Phase Mode
+Map	Button 4		LFO1 Wave
+Map	Button 5		LFO1 Dest
+Map	Button 6		LFO2 Dest
+Map	Button 7		Mod Env Invert
+Map	Button 8		Mod Env Dest
+Map	Button 9		Filter Env Invert
+Map	Button 10		Filter Type
+Map	Macro X		Filter Freq
+Map	Macro Y		Filter Res
+
+//Map	_control_	Filter Link Freq On/Off
+//Map	_control_	Filter2 On/Off
+//Map	_control_	LFO Sync Enable
+//Map	_control_	Osc1 Wave
+//Map	_control_	Osc2 Wave
+//Map	_control_	Osc2 Semitone
+//Map	_control_	Osc1 Octave
+//Map	_control_	Ring Mod
+//Map	_control_	Osc2 Octave
+//Map	_control_	Noise On/Off
+//Map	_control_	Filter Env Vel Amount
+//Map	_control_	Filter Kbd Track
+//Map	_control_	Osc1 Semitone
+//Map	_control_	Osc2 On/Off
+//Map	_control_	Osc2 Kbd Track
+//Map	_control_	Ext Mod Select
+//Map	_control_	Filter Freq Ext Mod
+//Map	_control_	LFO1 Ext Mod
+//Map	_control_	Amp Ext Mod
+//Map	_control_	FM Ext Mod
+//Map	_control_	Filter Freq Mod Wheel Amount
+//Map	_control_	Filter Res Mod Wheel Amount
+//Map	_control_	Osc1 Fine tune
+//Map	_control_	Osc2 Fine Tune
+//Map	_control_	FM Vel Amount
+//Map	_control_	Filter2 Freq Vel Amount
+//Map	_control_	Section=Osc
+//Map	_control_	Section=Filters
+//Map	_control_	Device Name
+//Map	_control_	Osc1 Kbd Track
+//Map	_control_	Patch Name
+//Map	_control_	Filter Decay Vel Amount
+//Map	_control_	Amp Vel Amount
+//Map	_control_	Mod Env Vel Amount
+//Map	_control_	Phase Vel Amount
+//Map	_control_	Mix Vel Amount
+//Map	_control_	Amp Attack Vel Amount
+//Map	_control_	Shift=ShiftDown
+//Map	_control_	Shift=ShiftUp
+//Map	_control_	ModeButton=Osc1
+//Map	_control_	ModeButton=Osc2
+//Map	_control_	ModeButton=Filter1
+//Map	_control_	ModeButton=Filter2
+//Map	_control_	ModeButton=Noise
+//Map	_control_	ModeButton=ModEnv
+//Map	_control_	ModeButton=LFO1
+//Map	_control_	ModeButton=LFO2
+//Map	_control_	ModeButton=FilterEnv
+//Map	_control_	ModeButton=AmpEnv
+//Map	_control_	Pitch Bend Range
+//Map	_control_	Polyphony
+//Map	_control_	C-1
+//Map	_control_	C#-1
+//Map	_control_	Variation=Filter & Amp
+//Map	_control_	Variation=Osc
+//Map	_control_	Variation=Mod
+//Map	_control_	Variation=Env
+//Map	_control_	Variation=Filters
+//Map	_control_	Variation=Osc & Mod
+//Map	_control_	Low Bandwidth On/Off
+//Map	_control_	Keyboard Shortcut Variations=FilterMod
+//Map	_control_	Keyboard Shortcut Variations=Env
+//Map	_control_	Keyboard Shortcut Variations=Osc
+//Map	_control_	Keyboard Shortcut Variations=
+//Map	_control_	Select Patch Delta
+//Map	_control_	Keyboard Shortcut Variations=v1
+//Map	_control_	Keyboard Shortcut Variations=v2
+//Map	_control_	Keyboard Shortcut Variations=v3
+//Map	_control_	3_2
+//Map	_control_	6_1
+//Map	_control_	6_2
+//Map	_control_	LFO1 Mod Wheel Amount
+//Map	_control_	Phase Diff Mod Wheel Amount
+//Map	_control_	FM Mod Wheel Amount
+//Map	_control_	7_1
+//Map	_control_	7_2
+//Map	_control_	Keyboard Shortcut Variations=Timbre
+//Map	_control_	Keyboard Shortcut Variations=Mod
+//Map	_control_	Layers=Osc
+//Map	_control_	Layers=Filter
+//Map	_control_	Layers=LFO
+//Map	_control_	Layers=Envs
+//Map	_control_	Osc_vars=Osc2
+//Map	_control_	Osc_vars=Osc1
+//Map	_control_	Filter_vars=Filter2
+//Map	_control_	Filter_vars=Filter Env
+//Map	_control_	Filter_vars=Filter1
+//Map	_control_	LFO_vars=LFO2
+//Map	_control_	LFO_vars=LFO1
+//Map	_control_	Env_vars=AmpEnv
+//Map	_control_	Env_vars=ModEnv
+//Map	_control_	Flip=Flip Off
+//Map	_control_	Flip=Flip On
+//Map	_control_	Active=On
+//Map	_control_	Active=Off
+//Map	_control_	Layers=Osc1
+//Map	_control_	Layers=Osc2
+//Map	_control_	Layers=Velocity
+//Map	_control_	Layers=LFO1
+//Map	_control_	Layers=LFO2
+//Map	_control_	Layers=Mod
+//Map	_control_	Layers=Env
+//Map	_control_	7 Rec Bank 1
+//Map	_control_	8 Rec Bank 1
+//Map	_control_	X
+//Map	_control_	1 Rec Bank 1
+//Map	_control_	2 Rec Bank 1
+//Map	_control_	3 Rec Bank 1
+//Map	_control_	4 Rec Bank 1
+//Map	_control_	5 Rec Bank 1
+//Map	_control_	6 Rec Bank 1
+//Map	_control_	Flip=Flipped
+//Map	_control_	Flip=Normal
+//Map	_control_	Display=DeviceName
+//Map	_control_	Display=ParaName
+//Map	_control_	Variation=Filter
+//Map	_control_	Variation=Amp & Osc
+//Map	_control_	Keyboard Shortcut Variations=Filter
+//Map	_control_	Keyboard Shortcut Variations=Amp & Osc
+//Map	_control_	Note On Indicator
+//Map	_control_	BlueClickState=BlueClickON
+//Map	_control_	BlueClickState=BlueClickOFF
+//Map	_control_	GreenClickState=GreenClickON
+//Map	_control_	GreenClickState=GreenClickOFF
+//Map	_control_	WhiteClickState=WhiteClickON
+//Map	_control_	WhiteClickState=WhiteClickOFF
+//Map	_control_	RedClickState=RedClickON
+//Map	_control_	RedClickState=RedClickOFF
+//Map	_control_	ShiftState=ShiftON
+//Map	_control_	ShiftState=ShiftOFF
+//Map	_control_	ControlSet=Main
+//Map	_control_	ControlSet=Osc
+//Map	_control_	ControlSet=Amp
+//Map	_control_	ControlSet=Filter
+//Map	_control_	ControlSet=LFO
+//Map	_control_	Filter 1 Frequency
+//Map	_control_	Filter 1 Resonance
+//Map	_control_	Filter 1 Env Amount

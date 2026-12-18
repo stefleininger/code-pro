@@ -2,8 +2,8 @@ Scope	Propellerheads	Dr.REX Loop Player
 //	Control Surface Item	Key	Remotable Item	Scale	Mode
 Map	Pitch Bend		Pitch Bend		
 Map	Modulation		Mod Wheel		
-Map	Back Button		Select Next Patch		
-Map	Forward Button		Select Previous Patch		
+Map	Back Button		Select Previous Patch		
+Map	Forward Button		Select Next Patch		
 Map	Fader 1		Master Level		
 Map	Fader 2		Amp Env Attack		
 Map	Fader 3		Amp Env Decay		

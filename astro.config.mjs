@@ -46,7 +46,7 @@ export default defineConfig({
 						{ label: "Vue d'ensemble & feuille de route", slug: 'extensions/introduction' },
 						{
 							label: 'Synthétiseurs',
-							items: [{ slug: 'extensions/europa' }, { slug: 'extensions/polytone' }],
+							items: [{ slug: 'extensions/europa' }, { slug: 'extensions/polytone' }, { slug: 'extensions/subtractor-analog-synthesizer' }, { slug: 'extensions/thor-polysonic-synthesizer' }],
 						},
 						{
 							label: 'Percussions & boucles',
