@@ -1,0 +1,107 @@
+---
+title: Rytmik
+description: Mapping des contrôles M-Audio Code 25 pour la boîte à rythmes Rytmik dans Reason Studio.
+sidebar:
+  badge:
+    text: Percussions
+    variant: note
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import { Image } from 'astro:assets';
+import rytmikImg from '../../../assets/extensions/rytmik-drum-machine.webp';
+
+- **Scope Reason :** `Propellerhead Software` / `se.propellerheads.DMFC`
+- **Type :** Boîte à rythmes 8 canaux (volumes, delay et reverb par canal, mute/solo, effets master)
+- **Contrôles actifs mappés :** 17 <span class="ctrl-fader">Faders</span>, 16 <span class="ctrl-knob">Knobs</span> (encodeurs), 16 <span class="ctrl-button">Buttons</span>, navigation patch (`Back` / `Forward`) et molettes
+
+<Image src={rytmikImg} alt="Interface de la boîte à rythmes Rytmik dans Reason Studio montrant les 8 canaux de batterie et les effets master" width={1200} format="webp" loading="lazy" class="fiche-img" />
+
+:::tip[Retour d'état LED (`Code25.lua`)]
+Les <span class="ctrl-button">Button 1</span> à <span class="ctrl-button">Button 16</span> bénéficient d'un retour d'état lumineux géré par `Code25.lua`, qui reflète l'état Mute et Solo des 8 canaux.
+:::
+
+## Correspondance des contrôles actifs
+
+<Tabs>
+  <TabItem label="Faders (1–17)">
+| Contrôle Code 25                         | Paramètre Rytmik       | Groupe / Usage                  |
+| :--------------------------------------- | :--------------------- | :------------------------------ |
+| <span class="ctrl-fader">Fader 1</span>  | `Drum_1_Volume`        | Canal 1 — Volume                |
+| <span class="ctrl-fader">Fader 2</span>  | `Drum_2_Volume`        | Canal 2 — Volume                |
+| <span class="ctrl-fader">Fader 3</span>  | `Drum_3_Volume`        | Canal 3 — Volume                |
+| <span class="ctrl-fader">Fader 4</span>  | `Drum_4_Volume`        | Canal 4 — Volume                |
+| <span class="ctrl-fader">Fader 5</span>  | `Drum_5_Volume`        | Canal 5 — Volume                |
+| <span class="ctrl-fader">Fader 6</span>  | `Drum_6_Volume`        | Canal 6 — Volume                |
+| <span class="ctrl-fader">Fader 7</span>  | `Drum_7_Volume`        | Canal 7 — Volume                |
+| <span class="ctrl-fader">Fader 8</span>  | `Drum_8_Volume`        | Canal 8 — Volume                |
+| <span class="ctrl-fader">Fader 9</span>  | `Master_Volume`        | Master — Volume                 |
+| <span class="ctrl-fader">Fader 10</span> | `Master_Reverb`        | Master — Reverb                 |
+| <span class="ctrl-fader">Fader 11</span> | `Delay_Time`           | Delay — Temps                   |
+| <span class="ctrl-fader">Fader 12</span> | `Delay_Feedback`       | Delay — Réinjection             |
+| <span class="ctrl-fader">Fader 13</span> | `Reverb_Decay`         | Reverb — Déclin                 |
+| <span class="ctrl-fader">Fader 14</span> | `Reverb_LoCut`         | Reverb — Coupe-bas              |
+| <span class="ctrl-fader">Fader 15</span> | `Reverb_HiCut`         | Reverb — Coupe-haut             |
+| <span class="ctrl-fader">Fader 16</span> | `Compressor_Threshold` | Compresseur — Seuil             |
+| <span class="ctrl-fader">Fader 17</span> | `Compressor_Ratio`     | Compresseur — Ratio             |
+  </TabItem>
+
+  <TabItem label="Knobs / Encodeurs (1–16)">
+| Contrôle Code 25                       | Paramètre Rytmik      | Groupe / Usage              |
+| :------------------------------------- | :-------------------- | :-------------------------- |
+| <span class="ctrl-knob">Knob 1</span>  | `Drum_1_Delay_Amount`  | Canal 1 — Envoi delay       |
+| <span class="ctrl-knob">Knob 2</span>  | `Drum_2_Delay_Amount`  | Canal 2 — Envoi delay       |
+| <span class="ctrl-knob">Knob 3</span>  | `Drum_1_Reverb_Amount` | Canal 1 — Envoi reverb      |
+| <span class="ctrl-knob">Knob 4</span>  | `Drum_2_Reverb_Amount` | Canal 2 — Envoi reverb      |
+| <span class="ctrl-knob">Knob 5</span>  | `Drum_3_Delay_Amount`  | Canal 3 — Envoi delay       |
+| <span class="ctrl-knob">Knob 6</span>  | `Drum_4_Delay_Amount`  | Canal 4 — Envoi delay       |
+| <span class="ctrl-knob">Knob 7</span>  | `Drum_3_Reverb_Amount` | Canal 3 — Envoi reverb      |
+| <span class="ctrl-knob">Knob 8</span>  | `Drum_4_Reverb_Amount` | Canal 4 — Envoi reverb      |
+| <span class="ctrl-knob">Knob 9</span>  | `Drum_5_Delay_Amount`  | Canal 5 — Envoi delay       |
+| <span class="ctrl-knob">Knob 10</span> | `Drum_6_Delay_Amount`  | Canal 6 — Envoi delay       |
+| <span class="ctrl-knob">Knob 11</span> | `Drum_5_Reverb_Amount` | Canal 5 — Envoi reverb      |
+| <span class="ctrl-knob">Knob 12</span> | `Drum_6_Reverb_Amount` | Canal 6 — Envoi reverb      |
+| <span class="ctrl-knob">Knob 13</span> | `Drum_7_Delay_Amount`  | Canal 7 — Envoi delay       |
+| <span class="ctrl-knob">Knob 14</span> | `Drum_8_Delay_Amount`  | Canal 8 — Envoi delay       |
+| <span class="ctrl-knob">Knob 15</span> | `Drum_7_Reverb_Amount` | Canal 7 — Envoi reverb      |
+| <span class="ctrl-knob">Knob 16</span> | `Drum_8_Reverb_Amount` | Canal 8 — Envoi reverb      |
+  </TabItem>
+
+  <TabItem label="Buttons (1–16)">
+| Contrôle Code 25                         | Paramètre Rytmik | Fonction          |
+| :--------------------------------------- | :--------------- | :---------------- |
+| <span class="ctrl-button">Button 1</span>  | `Drum_1_Mute`    | Canal 1 — Mute    |
+| <span class="ctrl-button">Button 2</span>  | `Drum_2_Mute`    | Canal 2 — Mute    |
+| <span class="ctrl-button">Button 3</span>  | `Drum_3_Mute`    | Canal 3 — Mute    |
+| <span class="ctrl-button">Button 4</span>  | `Drum_4_Mute`    | Canal 4 — Mute    |
+| <span class="ctrl-button">Button 5</span>  | `Drum_5_Mute`    | Canal 5 — Mute    |
+| <span class="ctrl-button">Button 6</span>  | `Drum_6_Mute`    | Canal 6 — Mute    |
+| <span class="ctrl-button">Button 7</span>  | `Drum_7_Mute`    | Canal 7 — Mute    |
+| <span class="ctrl-button">Button 8</span>  | `Drum_8_Mute`    | Canal 8 — Mute    |
+| <span class="ctrl-button">Button 9</span>  | `Drum_1_Solo`    | Canal 1 — Solo    |
+| <span class="ctrl-button">Button 10</span> | `Drum_2_Solo`    | Canal 2 — Solo    |
+| <span class="ctrl-button">Button 11</span> | `Drum_3_Solo`    | Canal 3 — Solo    |
+| <span class="ctrl-button">Button 12</span> | `Drum_4_Solo`    | Canal 4 — Solo    |
+| <span class="ctrl-button">Button 13</span> | `Drum_5_Solo`    | Canal 5 — Solo    |
+| <span class="ctrl-button">Button 14</span> | `Drum_6_Solo`    | Canal 6 — Solo    |
+| <span class="ctrl-button">Button 15</span> | `Drum_7_Solo`    | Canal 7 — Solo    |
+| <span class="ctrl-button">Button 16</span> | `Drum_8_Solo`    | Canal 8 — Solo    |
+  </TabItem>
+
+  <TabItem label="Navigation & Molettes">
+| Contrôle Code 25   | Paramètre Rytmik        | Comportement           |
+| :----------------- | :---------------------- | :--------------------- |
+| **Back Button**    | `Select Previous Patch` | Patch précédent        |
+| **Forward Button** | `Select Next Patch`     | Patch suivant          |
+| **Pitch Bend**     | `Master_Pitch`          | Master — Hauteur       |
+| **Modulation**     | `Master_Filter`         | Master — Filtre        |
+  </TabItem>
+</Tabs>
+
+## Paramètres disponibles non actifs (`//Map`)
+
+Les paramètres suivants figurent en commentaire (`//Map`) dans le fichier `Code 25.remotemap` pour **Rytmik** :
+
+- **Canaux :** `Drum_1_Pitch` à `Drum_8_Pitch`, `Drum_1_Dist_Drive` à `Drum_8_Dist_Drive`, `Drum_1_Pan` à `Drum_8_Pan`.
+- **Master :** `Master_Delay`, `Master_Decay`, `Master_Distortion`.
+- **Variations & affichage :** `Variation=A`, `Variation=B`, `Variation=Master`, `Variation=Pitch_Dist`, `Varation=M`, `Varation=P`, `Varation=DD`, `Varation=V`, `Device Name`, `Patch Name`, `7 Rec Bank 1`, `8 Rec Bank 1`.

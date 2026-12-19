@@ -1,0 +1,95 @@
+Scope	Propellerhead Software	se.propellerheads.DMFC
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+Map	Pitch Bend		Master_Pitch		
+Map	Modulation		Master_Filter		
+Map	Back Button		Select Previous Patch		
+Map	Forward Button		Select Next Patch		
+Map	Fader 1		Drum_1_Volume
+Map	Fader 2		Drum_2_Volume
+Map	Fader 3		Drum_3_Volume
+Map	Fader 4		Drum_4_Volume
+Map	Fader 5		Drum_5_Volume
+Map	Fader 6		Drum_6_Volume
+Map	Fader 7		Drum_7_Volume
+Map	Fader 8		Drum_8_Volume
+Map	Fader 9		Master_Volume
+Map	Fader 10		Master_Reverb
+Map	Fader 11		Delay_Time
+Map	Fader 12		Delay_Feedback
+Map	Fader 13		Reverb_Decay
+Map	Fader 14		Reverb_LoCut
+Map	Fader 15		Reverb_HiCut
+Map	Fader 16		Compressor_Threshold
+Map	Fader 17		Compressor_Ratio
+Map	Knob 1		Drum_1_Delay_Amount
+Map	Knob 2		Drum_2_Delay_Amount
+Map	Knob 3		Drum_1_Reverb_Amount
+Map	Knob 4		Drum_2_Reverb_Amount
+Map	Knob 5		Drum_3_Delay_Amount
+Map	Knob 6		Drum_4_Delay_Amount
+Map	Knob 7		Drum_3_Reverb_Amount
+Map	Knob 8		Drum_4_Reverb_Amount
+Map	Knob 9		Drum_5_Delay_Amount
+Map	Knob 10		Drum_6_Delay_Amount
+Map	Knob 11		Drum_5_Reverb_Amount
+Map	Knob 12		Drum_6_Reverb_Amount
+Map	Knob 13		Drum_7_Delay_Amount
+Map	Knob 14		Drum_8_Delay_Amount
+Map	Knob 15		Drum_7_Reverb_Amount
+Map	Knob 16		Drum_8_Reverb_Amount
+Map	Button 1		Drum_1_Mute
+Map	Button 2		Drum_2_Mute
+Map	Button 3		Drum_3_Mute
+Map	Button 4		Drum_4_Mute
+Map	Button 5		Drum_5_Mute
+Map	Button 6		Drum_6_Mute
+Map	Button 7		Drum_7_Mute
+Map	Button 8		Drum_8_Mute
+Map	Button 9		Drum_1_Solo
+Map	Button 10		Drum_2_Solo
+Map	Button 11		Drum_3_Solo
+Map	Button 12		Drum_4_Solo
+Map	Button 13		Drum_5_Solo
+Map	Button 14		Drum_6_Solo
+Map	Button 15		Drum_7_Solo
+Map	Button 16		Drum_8_Solo
+
+//Map	_control_	Master_Delay
+//Map	_control_	Master_Decay
+//Map	_control_	Master_Distortion
+//Map	_control_	Drum_1_Pitch
+//Map	_control_	Drum_2_Pitch
+//Map	_control_	Drum_3_Pitch
+//Map	_control_	Drum_4_Pitch
+//Map	_control_	Drum_5_Pitch
+//Map	_control_	Drum_6_Pitch
+//Map	_control_	Drum_7_Pitch
+//Map	_control_	Drum_8_Pitch
+//Map	_control_	Drum_1_Dist_Drive
+//Map	_control_	Drum_2_Dist_Drive
+//Map	_control_	Drum_3_Dist_Drive
+//Map	_control_	Drum_4_Dist_Drive
+//Map	_control_	Drum_5_Dist_Drive
+//Map	_control_	Drum_6_Dist_Drive
+//Map	_control_	Drum_7_Dist_Drive
+//Map	_control_	Drum_8_Dist_Drive
+//Map	_control_	Variation=A
+//Map	_control_	Variation=B
+//Map	_control_	Device Name
+//Map	_control_	Patch Name
+//Map	_control_	Varation=M
+//Map	_control_	Varation=P
+//Map	_control_	Varation=DD
+//Map	_control_	Varation=V
+//Map	_control_	Drum_1_Pan
+//Map	_control_	Drum_2_Pan
+//Map	_control_	Drum_3_Pan
+//Map	_control_	Drum_4_Pan
+//Map	_control_	Drum_5_Pan
+//Map	_control_	Drum_6_Pan
+//Map	_control_	Drum_7_Pan
+//Map	_control_	Drum_8_Pan
+//Map	_control_	7 Rec Bank 1
+//Map	_control_	8 Rec Bank 1
+//Map	_control_	Variation=Master
+//Map	_control_	Variation=Pitch_Dist

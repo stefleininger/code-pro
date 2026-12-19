@@ -46,7 +46,13 @@ export default defineConfig({
 						{ label: "Vue d'ensemble & feuille de route", slug: 'extensions/introduction' },
 						{
 							label: 'Synthétiseurs',
-							items: [{ slug: 'extensions/europa' }, { slug: 'extensions/polytone' }, { slug: 'extensions/subtractor-analog-synthesizer' }, { slug: 'extensions/thor-polysonic-synthesizer' }, { slug: 'extensions/malstrom-graintable-synthesizer' }],
+							items: [
+								{ slug: 'extensions/europa' },
+								{ slug: 'extensions/polytone' },
+								{ slug: 'extensions/subtractor-analog-synthesizer' },
+								{ slug: 'extensions/thor-polysonic-synthesizer' },
+								{ slug: 'extensions/malstrom-graintable-synthesizer' },
+							],
 						},
 						{
 							label: 'Percussions & boucles',
@@ -54,6 +60,7 @@ export default defineConfig({
 								{ slug: 'extensions/kong-drum-designer' },
 								{ slug: 'extensions/redrum-drum-computer' },
 								{ slug: 'extensions/dr-rex-loop-player' },
+								{ slug: 'extensions/rytmik-drum-machine' },
 							],
 						},
 						{
