@@ -6,10 +6,11 @@ sidebar:
 ---
 
 import { Steps, Aside } from '@astrojs/starlight/components';
+import { FileTree } from '@astrojs/starlight/components';
 
 Ce guide installe les fichiers de mapping du contrôleur **M-Audio Code** dans **Reason Studio** (documentation rédigée pour Reason 14) : le script codec `Code25.lua` et le fichier de mapping `Code 25.remotemap` — attention à l'espace dans le nom — qui relient les faders, encodeurs, boutons et le pavé XY du Code aux périphériques du rack.
 
-Les fichiers de mapping vivent dans le dépôt [M-Audio-CODE-Pro-For-Reason-Studio](https://github.com/stefleininger/M-Audio-CODE-Pro-For-Reason-Studio) (version v2.0.2), dans le dossier `code25/` : `Code25.lua` et `Code 25.remotemap`, sans autre fichier associé. Ce site-ci documente, extension par extension, ce que chaque contrôle pilote une fois le mapping installé.
+Les fichiers de mapping vivent dans le dépôt [M-Audio-CODE-Pro-For-Reason-Studio](https://github.com/stefleininger/M-Audio-CODE-Pro-For-Reason-Studio) (version v2.1.1), dans le dossier `code25/` : `Code25.lua` et `Code 25.remotemap`, sans autre fichier associé. Ce site-ci documente, extension par extension, ce que chaque contrôle pilote une fois le mapping installé.
 
 ## Prérequis
 
@@ -19,27 +20,71 @@ Les fichiers de mapping vivent dans le dépôt [M-Audio-CODE-Pro-For-Reason-Stud
 
 ## Installation
 
+<Aside type="caution" title="Ne pas installer dans le dossier de Reason">
+N'installez pas ces fichiers dans le dossier d'installation de Reason (`C:\Program Files\Propellerhead\Reason 14\Remote\DefaultCodecs\...`) : chaque mise à jour de Reason réécrit ce dossier avec les codecs d'usine et écrasera votre codec personnalisé. Le dossier utilisateur `%APPDATA%\Propellerhead Software\Remote\` ci-dessous n'est jamais touché par l'installeur.
+</Aside>
+
 <Steps>
 
 1. **Fermez Reason complètement.** Reason ne lit les codecs et les maps Remote qu'au démarrage : installer les fichiers pendant qu'il tourne ne produira aucun effet visible.
 
-2. **Sauvegardez les fichiers d'origine** si une version du mapping est déjà installée : renommez-les en `Code25.lua.bak` et `Code 25.remotemap.bak` pour pouvoir revenir en arrière.
+2. **Copiez le codec Lua** (`code25/Code25.lua` et `code25/Code.luacodec`) dans le dossier des codecs Lua Remote, sous un dossier fabricant `M-Audio` :
 
-3. **Copiez le codec Lua** (`code25/Code25.lua`) dans le dossier des codecs Lua Remote, sous un dossier fabricant `M-Audio` :
+    <FileTree>
+    - %APPDATA% pour **Windows**
+      - `Propellerhead Software`
+          - Remote
+            - Codecs
+              - `Lua Codecs`
+                - M-Audio
+                  - **Code25.lua**
+                  - **Code.luacodec**
+    </FileTree>
+    <FileTree>
+    - ~ pour **macOS**
+      - Library
+        - `Application Support`
+          - `Propellerhead Software`
+            - Remote
+                - Codecs
+                  - `Lua Codecs`
+                    - M-Audio
+                      - **Code25.lua**
+                      - **Code.luacodec**
+    </FileTree>
 
-   - **Windows** : `%APPDATA%\Propellerhead Software\Remote\DefaultCodecs\Lua Codecs\M-Audio\`
-   - **macOS** : `~/Library/Application Support/Propellerhead Software/Remote/Codecs/Lua Codecs/M-Audio/`
+3. **Copiez le fichier de mapping** (`code25/Code 25.remotemap`, avec l'espace) dans le dossier des maps Remote, là aussi sous `M-Audio` :
 
-4. **Copiez le fichier de mapping** (`code25/Code 25.remotemap`, avec l'espace) dans le dossier des maps Remote, là aussi sous `M-Audio` :
+    <FileTree>
+    - %APPDATA% pour **Windows**
+      - `Propellerhead Software`
+          - Remote
+            - Maps
+              - `M-Audio`
+                - **`Code 25.remotemap`**
+    </FileTree>
+    <FileTree>
+    - ~ pour **macOS**
+      - Library
+        - `Application Support`
+          - `Propellerhead Software`
+            - Remote
+                - Maps
+                  - M-Audio
+                    - **`Code 25.remotemap`**
+    </FileTree>
 
-   - **Windows** : `%APPDATA%\Propellerhead Software\Remote\DefaultsMaps\M-Audio\`
-   - **macOS** : `~/Library/Application Support/Propellerhead Software/Remote/Maps/M-Audio/`
+4. **Relancez Reason**, puis ouvrez **Préférences → Surfaces de contrôle et claviers**.
 
-5. **Relancez Reason**, puis ouvrez **Préférences → Surfaces de contrôle et claviers**.
+5. **Ajoutez le M-Audio Code 25 Pro** : cliquez sur « Ajouter » et choisissez le modèle M-Audio Code 25 Pro dans la liste des fabricants, ou laissez Reason le détecter automatiquement. Vérifiez que les ports MIDI d'entrée et de sortie pointent bien vers le Code (
+   - **USB MIDI In:** Code 25, 
+   - **Editor:** MIDIIN3 (Code 25),
+   - **HUI (transport):** MIDIIN4 (Code 25),
+   - **USB MIDI Out:** Code 25,
+   - **Editor:** MIDIOUT3 (Code 25),
+   - **HUI (transport):** MIDIOUT4 (Code 25))
 
-6. **Ajoutez le M-Audio Code 25** : cliquez sur « Ajouter » et choisissez le modèle M-Audio Code 25 dans la liste des fabricants, ou laissez Reason le détecter automatiquement. Vérifiez que les ports MIDI d'entrée et de sortie pointent bien vers le Code, et que le port de sortie des LED (`LED_OUTPUT_PORT`, 2 par défaut dans le mapping) correspond à votre branchement.
-
-7. **Vérifiez le mapping** : créez un périphérique documenté sur ce site — par exemple [Europa](/code-pro/extensions/europa/) ou [Kong Drum Designer](/code-pro/extensions/kong-drum-designer/) — sélectionnez-le dans le rack et bougez un fader : le paramètre correspondant doit réagir, et les boutons doivent renvoyer leur retour LED comme décrit dans la fiche de l'extension.
+6. **Vérifiez le mapping** : créez un périphérique documenté sur ce site — par exemple [Europa](/code-pro/extensions/europa/) ou [Kong Drum Designer](/code-pro/extensions/kong-drum-designer/) — sélectionnez-le dans le rack et bougez un fader : le paramètre correspondant doit réagir, et les boutons doivent renvoyer leur retour LED comme décrit dans la fiche de l'extension.
 
 </Steps>
 
