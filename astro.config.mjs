@@ -52,6 +52,7 @@ export default defineConfig({
 								{ slug: 'extensions/subtractor-analog-synthesizer' },
 								{ slug: 'extensions/thor-polysonic-synthesizer' },
 								{ slug: 'extensions/malstrom-graintable-synthesizer' },
+								{ slug: 'extensions/complex-1' },
 							],
 						},
 						{
@@ -68,6 +69,7 @@ export default defineConfig({
 							items: [{ slug: 'extensions/acoustic-guitarist' },
 								 	{ slug: 'extensions/electric-guitarist-pop-chords' },
 									{ slug: 'extensions/electric-guitarist-power-chords' },
+									{ slug: 'extensions/id8' },
 							],
 						},
 					],

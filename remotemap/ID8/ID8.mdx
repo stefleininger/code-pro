@@ -1,0 +1,49 @@
+---
+title: ID8
+description: Mapping des contrôles M-Audio Code 25 pour le module d'instruments ID8 dans Reason Studio.
+sidebar:
+  badge:
+    text: Instrument
+    variant: note
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import { Image } from 'astro:assets';
+import id8Img from '../../../assets/extensions/id8.webp';
+
+- **Scope Reason :** `Propellerheads` / `ID8 Instrument Device`
+- **Type :** Module d'instruments généralistes (4 sons A à D, 2 paramètres par son)
+- **Contrôles actifs mappés :** 1 <span class="ctrl-fader">Fader</span>, 2 <span class="ctrl-knob">Knobs</span> (encodeurs), 4 <span class="ctrl-button">Buttons</span>, navigation par catégorie (`Back` / `Forward`) et molettes
+
+<Image src={id8Img} alt="Interface du module d'instruments ID8 dans Reason Studio" width={1200} format="webp" loading="lazy" class="fiche-img" />
+
+## Correspondance des contrôles actifs
+
+<Tabs>
+  <TabItem label="Fader, Knobs & Buttons">
+| Contrôle Code 25 | Paramètre ID8 |
+| :--------------- | :------------ |
+| <span class="ctrl-fader">Fader 1</span> | `Volume` |
+| <span class="ctrl-knob">Knob 1</span> | `Parameter 1` |
+| <span class="ctrl-knob">Knob 2</span> | `Parameter 2` |
+| <span class="ctrl-button">Button 1</span> | `Sound A` |
+| <span class="ctrl-button">Button 2</span> | `Sound B` |
+| <span class="ctrl-button">Button 3</span> | `Sound C` |
+| <span class="ctrl-button">Button 4</span> | `Sound D` |
+  </TabItem>
+
+  <TabItem label="Navigation & Molettes">
+| Contrôle Code 25 | Paramètre ID8 |
+| :--------------- | :------------ |
+| **Back Button** | `Select Previous Category` |
+| **Forward Button** | `Select Next Category` |
+| **Pitch Bend** | `Pitch Bend` |
+| **Modulation** | `Mod Wheel` |
+  </TabItem>
+</Tabs>
+
+## Paramètres disponibles non actifs (`//Map`)
+
+Les paramètres suivants figurent en commentaire (`//Map`) dans le fichier `Code 25.remotemap` pour **ID8** :
+
+`Select Previous Preset`, `Select Next Preset`, `Device Name`, `Preset`, `Sound`, `Category`, `Shift=ShiftDown`, `Shift=ShiftUp`, `Sound Name`, `C-1`, `C#-1`, `Select Previous Sound`, `Select Next Sound`, `Flip=Flip Off`, `Flip=Flip On`, `Active=On`, `Active=Off`, `Category Name`, `5 Rec Bank 1`, `6 Rec Bank 1`, `7 Rec Bank 1`, `8 Rec Bank 1`, `Display=DeviceName`, `Display=ParaName`, `Flip=Flipped`, `Flip=Normal`, `Note On Indicator`, `BlueClickState=BlueClickON`, `BlueClickState=BlueClickOFF`, `GreenClickState=GreenClickON`, `GreenClickState=GreenClickOFF`, `WhiteClickState=WhiteClickON`, `WhiteClickState=WhiteClickOFF`, `RedClickState=RedClickON`, `RedClickState=RedClickOFF`.

@@ -1,0 +1,104 @@
+---
+title: Complex-1
+description: Mapping des contrôles M-Audio Code 25 pour le synthétiseur modulaire Complex-1 dans Reason Studio.
+sidebar:
+  badge:
+    text: Synthétiseur
+    variant: note
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import { Image } from 'astro:assets';
+import complexImg from '../../../assets/extensions/complex-1.webp';
+
+- **Scope Reason :** `Propellerhead Software` / `se.propellerheads.Complex`
+- **Type :** Synthétiseur modulaire (3 oscillateurs, shaper, comb filter, filtre, LPG, reverb)
+- **Contrôles actifs mappés :** 20 <span class="ctrl-fader">Faders</span>, 16 <span class="ctrl-knob">Knobs</span> (encodeurs), 10 <span class="ctrl-button">Buttons</span>, <span class="ctrl-xy">Macro X/Y</span>, navigation patch (`Back` / `Forward`) et molettes
+
+<Image src={complexImg} alt="Interface du synthétiseur modulaire Complex-1 dans Reason Studio" width={1200} format="webp" loading="lazy" class="fiche-img" />
+
+:::tip[Retour d'état LED (`Code25.lua`)]
+Les <span class="ctrl-button">Button 5</span> à <span class="ctrl-button">Button 7</span> et <span class="ctrl-button">Button 10</span> (Osc Sync, Follow Host, Reverb On, Comb Pitch To Freq) sont des interrupteurs avec sortie d'état : leur LED reflète l'état via `Code25.lua`. Les boutons de routage CV (1 à 4, 9) sélectionnent une source parmi 47, sans retour d'état simple.
+:::
+
+## Correspondance des contrôles actifs
+
+<Tabs>
+  <TabItem label="Faders (1–20)">
+| Contrôle Code 25 | Paramètre Complex-1 |
+| :--------------- | :------------------ |
+| <span class="ctrl-fader">Fader 1</span> | `Master Level` |
+| <span class="ctrl-fader">Fader 2</span> | `Vol 1` |
+| <span class="ctrl-fader">Fader 3</span> | `Vol 2` |
+| <span class="ctrl-fader">Fader 4</span> | `Vol 3` |
+| <span class="ctrl-fader">Fader 5</span> | `Filter Drive` |
+| <span class="ctrl-fader">Fader 6</span> | `Attack` |
+| <span class="ctrl-fader">Fader 7</span> | `Decay` |
+| <span class="ctrl-fader">Fader 8</span> | `Sustain` |
+| <span class="ctrl-fader">Fader 9</span> | `Release` |
+| <span class="ctrl-fader">Fader 10</span> | `LFO Rate` |
+| <span class="ctrl-fader">Fader 11</span> | `LPG1 Attack` |
+| <span class="ctrl-fader">Fader 12</span> | `LPG 1 Release` |
+| <span class="ctrl-fader">Fader 13</span> | `LPG 2 Attack` |
+| <span class="ctrl-fader">Fader 14</span> | `LPG 2 Release` |
+| <span class="ctrl-fader">Fader 15</span> | `Osc Mix` |
+| <span class="ctrl-fader">Fader 16</span> | `Osc 1 Pitch` |
+| <span class="ctrl-fader">Fader 17</span> | `Osc 1 Tune` |
+| <span class="ctrl-fader">Fader 18</span> | `Osc 2 Pitch` |
+| <span class="ctrl-fader">Fader 19</span> | `Osc 2 Tune` |
+| <span class="ctrl-fader">Fader 20</span> | `Osc 3 Pitch` |
+  </TabItem>
+
+  <TabItem label="Knobs / Encodeurs (1–16)">
+| Contrôle Code 25 | Paramètre Complex-1 |
+| :--------------- | :------------------ |
+| <span class="ctrl-knob">Knob 1</span> | `Pan 1` |
+| <span class="ctrl-knob">Knob 2</span> | `Pan 2` |
+| <span class="ctrl-knob">Knob 3</span> | `Shaper Drive` |
+| <span class="ctrl-knob">Knob 4</span> | `Shaper Sym` |
+| <span class="ctrl-knob">Knob 5</span> | `Osc 1 Shape` |
+| <span class="ctrl-knob">Knob 6</span> | `Osc 2 Shape` |
+| <span class="ctrl-knob">Knob 7</span> | `Osc1 To Osc2 FM` |
+| <span class="ctrl-knob">Knob 8</span> | `Osc1 To Osc2 AM` |
+| <span class="ctrl-knob">Knob 9</span> | `LPG 1 Filter` |
+| <span class="ctrl-knob">Knob 10</span> | `LPG 2 Filter` |
+| <span class="ctrl-knob">Knob 11</span> | `Noise Color` |
+| <span class="ctrl-knob">Knob 12</span> | `Noise Rate` |
+| <span class="ctrl-knob">Knob 13</span> | `Clock 1 Rate` |
+| <span class="ctrl-knob">Knob 14</span> | `Clock 2 Rate` |
+| <span class="ctrl-knob">Knob 15</span> | `Reverb Level` |
+| <span class="ctrl-knob">Knob 16</span> | `Reverb Decay` |
+  </TabItem>
+
+  <TabItem label="Buttons (1–10)">
+| Contrôle Code 25 | Paramètre Complex-1 |
+| :--------------- | :------------------ |
+| <span class="ctrl-button">Button 1</span> | `Output Mixer 1 In` |
+| <span class="ctrl-button">Button 2</span> | `Output Mixer 2 In` |
+| <span class="ctrl-button">Button 3</span> | `Output Mixer 3 In` |
+| <span class="ctrl-button">Button 4</span> | `Osc Pitch In` |
+| <span class="ctrl-button">Button 5</span> | `Osc Sync` |
+| <span class="ctrl-button">Button 6</span> | `Follow Host` |
+| <span class="ctrl-button">Button 7</span> | `Reverb On` |
+| <span class="ctrl-button">Button 8</span> | `Reverb Type` |
+| <span class="ctrl-button">Button 9</span> | `Comb In` |
+| <span class="ctrl-button">Button 10</span> | `Comb Pitch To Freq` |
+  </TabItem>
+
+  <TabItem label="Navigation, Macro XY & Molettes">
+| Contrôle Code 25 | Paramètre Complex-1 |
+| :--------------- | :------------------ |
+| **Back Button** | `Select Previous Patch` |
+| **Forward Button** | `Select Next Patch` |
+| **Pitch Bend** | `Pitch Bend` |
+| **Modulation** | `Mod Wheel` |
+| <span class="ctrl-xy">Macro X</span> | `Filter Freq` |
+| <span class="ctrl-xy">Macro Y</span> | `Filter Reso` |
+  </TabItem>
+</Tabs>
+
+## Paramètres disponibles non actifs (`//Map`)
+
+Les paramètres suivants figurent en commentaire (`//Map`) dans le fichier `Code 25.remotemap` pour **Complex-1** :
+
+`Osc 1 AM Amt`, `Osc 1 FM Amt`, `Osc 1 Pitch Amt`, `Osc 1 Shape Amt`, `Osc 2 AM Amt`, `Osc 2 FM Amt`, `Osc 2 Pitch Amt`, `Osc 2 Shape Amt`, `Osc Mix Amt`, `Osc 3 Pitch Amt1`, `Osc 3 Pitch Amt2`, `Osc 3 Range`, `Osc 3 Shape`, `Osc 3 Shape Amt`, `Noise Color Amt`, `Noise Rate Amt`, `Shaper Drive Amt`, `Shaper Sym Amt`, `Comb FB`, `Comb FB Amt`, `Comb Freq`, `Comb Freq Amt`, `Comb Gain`, `Comb Peak`, `Comb Peak Amt`, `Comb Pitch`, `Comb Pitch Amt`, `Comb DryWet`, `Auto`, `Retrig`, `Osc 1 Wave`, `Osc 2 Wave`, `Noise Type`, `Shaper Type`, `LFO Wave`, `Function Select`, `Seq Len`, `Filter FM Amt`, `Filter Freq Amt1`, `Filter Freq Amt2`, `Filter Reso Amt`, `LPG 1 Attack Amt`, `LPG 1 Release Amt`, `LPG 2 Attack Amt`, `LPG 2 Release Amt`, `Pan 1 Amt`, `Pan 3`, `Pan 3 Amt`, `LFO Rate Amt`, `Mix 1 Amt`, `Mix 2 Amt`, `Mix 3 Amt`, `Lag`, `Amp 1 Amt`, `Amp 2 Amt`, `Amp 3 Amt`, `Clock 1 Len`, `Clock 2 Len`, `Clock Rate Multiply`, `Scale`, `Note Range`, `Quant Range`, `Bend Range`, `Osc 2 Pitch In`, `Osc2 Shape In`, `Osc1 To Osc2 FM In`, `Osc1 To Osc2 AM In`, `Osc 1 Shape In`, `Osc 1 FM In`, `Osc 1 AM In`, `Env Trig In`, `Amp 1 In1`, `Amp 1 In2`, `Filter In`, `Filter FM In`, `Filter Freq In1`, `Osc 1 Pitch In`, `Filter Freq In2`, `LFO Rate In`, `Shaper In`, `Amp 2 In2`, `Shaper Drive In`, `Shaper Sym In`, `Osc Mix In`, `Lag Rate In`, `Lag In`, `LFO Reset In`, `ClockEnable 2 In`, `LPG 1 In`, `LPG 1 Trig In`, `LPG 1 Rate In`, `Noise Sync In`, `Noise Color In`, `Noise Rate In`, `Comb Pitch In`, `Comb FB In`, `Comb Freq In`, `Comb Peak In`, `Pan In`, `Amp 2 In1`, `Amp 3 In1`, `Amp 3 In2`, `Vol 2 In`, `Vol 1 In`, `Vol 3 In`, `Quant 2 In`, `Seq Step In`, `Filter Reso In`, `Mix 1 In1`, `Mix 1 In2`, `Mix 2 In1`, `Mix 2 In2`, `Osc 3 Pitch In2`, `Osc 3 Shape In`, `Osc 3 Pitch In1`, `Seq Reset In`, `Note Offset`, `Function X In`, `Function Y In`, `CV1 In`, `CV2 In`, `Clock Multiply In`, `Mix 3 In1`, `Mix 3 In2`, `LPG 1 EnvF In`, `Scope In`, `Scope Speed`, `LPG 2 In`, `LPG 2 Trig In`, `LPG 2 Rate In`, `LPG 2 EnvF In`, `Osc 2 FM In`, `Osc 2 AM In`, `Seq Pos`, `Portamento`, `Device Name`, `Patch Name`, `Select Patch Delta`.

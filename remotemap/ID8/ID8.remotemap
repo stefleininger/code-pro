@@ -1,0 +1,49 @@
+Scope	Propellerheads	ID8 Instrument Device
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+Map	Pitch Bend		Pitch Bend		
+Map	Modulation		Mod Wheel		
+Map	Back Button		Select Previous Category
+Map	Forward Button		Select Next Category
+Map	Fader 1		Volume
+Map	Knob 1		Parameter 1
+Map	Knob 2		Parameter 2
+Map	Button 1		Sound A
+Map	Button 2		Sound B
+Map	Button 3		Sound C
+Map	Button 4		Sound D
+
+//Map	_control_	Select Previous Preset
+//Map	_control_	Select Next Preset
+//Map	_control_	Device Name
+//Map	_control_	Preset
+//Map	_control_	Sound
+//Map	_control_	Category
+//Map	_control_	Shift=ShiftDown
+//Map	_control_	Shift=ShiftUp
+//Map	_control_	Sound Name
+//Map	_control_	C-1
+//Map	_control_	C#-1
+//Map	_control_	Select Previous Sound
+//Map	_control_	Select Next Sound
+//Map	_control_	Flip=Flip Off
+//Map	_control_	Flip=Flip On
+//Map	_control_	Active=On
+//Map	_control_	Active=Off
+//Map	_control_	Category Name
+//Map	_control_	5 Rec Bank 1
+//Map	_control_	6 Rec Bank 1
+//Map	_control_	7 Rec Bank 1
+//Map	_control_	8 Rec Bank 1
+//Map	_control_	Display=DeviceName
+//Map	_control_	Display=ParaName
+//Map	_control_	Flip=Flipped
+//Map	_control_	Flip=Normal
+//Map	_control_	Note On Indicator
+//Map	_control_	BlueClickState=BlueClickON
+//Map	_control_	BlueClickState=BlueClickOFF
+//Map	_control_	GreenClickState=GreenClickON
+//Map	_control_	GreenClickState=GreenClickOFF
+//Map	_control_	WhiteClickState=WhiteClickON
+//Map	_control_	WhiteClickState=WhiteClickOFF
+//Map	_control_	RedClickState=RedClickON
+//Map	_control_	RedClickState=RedClickOFF

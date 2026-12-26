@@ -1,4 +1,5 @@
 Scope	Propellerhead Software	se.propellerheads.Europa
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
 Map	Pitch Bend		Pitch Bend		
 Map	Modulation		Mod Wheel		
 Map	Back Button		Select Previous Patch		
